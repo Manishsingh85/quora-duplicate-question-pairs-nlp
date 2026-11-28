@@ -1,0 +1,1501 @@
+id,qid1,qid2,question1,question2,is_duplicate
+1,1,2,How do I master Python in a short time?,What is the difference between AI and machine learning?,0
+2,3,4,Why is SQL important for data engineering?,How critical is SQL knowledge in data engineering?,1
+3,5,6,What laptop should I buy for machine learning and data science?,How can I lose weight naturally without supplements?,0
+4,7,8,How can I learn Python programming quickly?,What are the best ways to learn Python fast?,1
+5,9,10,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+6,11,12,What is the fastest way to learn Python?,How do I master Python in a short time?,1
+7,13,14,What is the best way to become fluent in spoken English?,What are the top laptops recommended for data science work?,0
+8,15,16,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+9,17,18,What is the difference between AI and machine learning?,How do I prepare for data analyst interviews?,0
+10,19,20,What is the difference between AI and machine learning?,Can someone explain AI vs ML in simple terms?,1
+11,21,22,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+12,23,24,Can someone explain AI vs ML in simple terms?,How does artificial intelligence differ from machine learning?,1
+13,25,26,What are the best investment options for beginners?,What are natural ways to reduce body weight safely?,0
+14,27,28,What are the top laptops recommended for data science work?,What laptop should I buy for machine learning and data science?,1
+15,29,30,What is the difference between AI and machine learning?,How do I lose weight fast using natural methods?,0
+16,31,32,Which is the best laptop for data science in 2025?,What are the top laptops recommended for data science work?,1
+17,33,34,Which is the best laptop for data science in 2025?,How do I improve my English speaking skills?,0
+18,35,36,What is the best way to become fluent in spoken English?,How can I practice speaking English more effectively?,1
+19,37,38,How does artificial intelligence differ from machine learning?,What laptop should I buy for machine learning and data science?,0
+20,39,40,How critical is SQL knowledge in data engineering?,What makes SQL essential for data engineers?,1
+21,41,42,What are the top laptops recommended for data science work?,How can I lose weight naturally without supplements?,0
+22,43,44,Why is SQL important for data engineering?,What makes SQL essential for data engineers?,1
+23,45,46,What is the capital of France?,What is the population of Germany?,0
+24,47,48,How critical is SQL knowledge in data engineering?,What makes SQL essential for data engineers?,1
+25,49,50,How can I learn Python programming quickly?,What laptop should I buy for machine learning and data science?,0
+26,51,52,What is the best way to become fluent in spoken English?,How do I improve my English speaking skills?,1
+27,53,54,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+28,55,56,What is the difference between AI and machine learning?,How does artificial intelligence differ from machine learning?,1
+29,57,58,What are the best investment options for beginners?,How do I file income tax returns online?,0
+30,59,60,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+31,61,62,What is the capital of France?,What is the population of Germany?,0
+32,63,64,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+33,65,66,How do I improve my English speaking skills?,How do I prepare for data analyst interviews?,0
+34,67,68,What are the best investment options for beginners?,How do I start investing as a complete beginner?,1
+35,69,70,How do I prepare for data analyst interviews?,Can someone explain AI vs ML in simple terms?,0
+36,71,72,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+37,73,74,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+38,75,76,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+39,77,78,How can I learn Python programming quickly?,Can someone explain AI vs ML in simple terms?,0
+40,79,80,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+41,81,82,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+42,83,84,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+43,85,86,How can I lose weight naturally without supplements?,How do I start investing as a complete beginner?,0
+44,87,88,What are the top laptops recommended for data science work?,What laptop should I buy for machine learning and data science?,1
+45,89,90,What makes SQL essential for data engineers?,Which is the best laptop for data science in 2025?,0
+46,91,92,How do I master Python in a short time?,What is the fastest way to learn Python?,1
+47,93,94,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+48,95,96,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+49,97,98,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+50,99,100,Which is the best laptop for data science in 2025?,What laptop should I buy for machine learning and data science?,1
+51,101,102,How should I study for an entry-level data analyst role?,What laptop should I buy for machine learning and data science?,0
+52,103,104,What is the best way to crack a data analyst interview?,How should I study for an entry-level data analyst role?,1
+53,105,106,What makes SQL essential for data engineers?,How does artificial intelligence differ from machine learning?,0
+54,107,108,How does artificial intelligence differ from machine learning?,Can someone explain AI vs ML in simple terms?,1
+55,109,110,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+56,111,112,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+57,113,114,Why is SQL important for data engineering?,How can I lose weight naturally without supplements?,0
+58,115,116,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+59,117,118,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+60,119,120,What is the difference between AI and machine learning?,Can someone explain AI vs ML in simple terms?,1
+61,121,122,What are the best investment options for beginners?,How do I file income tax returns online?,0
+62,123,124,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+63,125,126,Where should a beginner start investing money?,What laptop should I buy for machine learning and data science?,0
+64,127,128,Why is SQL important for data engineering?,How critical is SQL knowledge in data engineering?,1
+65,129,130,How does artificial intelligence differ from machine learning?,What makes SQL essential for data engineers?,0
+66,131,132,How can I learn Python programming quickly?,What are the best ways to learn Python fast?,1
+67,133,134,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+68,135,136,Which is the best laptop for data science in 2025?,What are the top laptops recommended for data science work?,1
+69,137,138,What are the best investment options for beginners?,How do I file income tax returns online?,0
+70,139,140,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+71,141,142,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+72,143,144,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+73,145,146,What is the capital of France?,What is the population of Germany?,0
+74,147,148,How can I learn Python programming quickly?,What are the best ways to learn Python fast?,1
+75,149,150,What are the best investment options for beginners?,How do I file income tax returns online?,0
+76,151,152,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+77,153,154,How do I prepare for data analyst interviews?,What makes SQL essential for data engineers?,0
+78,155,156,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+79,157,158,What is the capital of France?,What is the population of Germany?,0
+80,159,160,What are the best investment options for beginners?,How do I start investing as a complete beginner?,1
+81,161,162,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+82,163,164,How do I master Python in a short time?,How can I learn Python programming quickly?,1
+83,165,166,What are the best investment options for beginners?,How do I file income tax returns online?,0
+84,167,168,How do I prepare for data analyst interviews?,How should I study for an entry-level data analyst role?,1
+85,169,170,Which is the best laptop for data science in 2025?,How do I lose weight fast using natural methods?,0
+86,171,172,What makes SQL essential for data engineers?,Why is SQL important for data engineering?,1
+87,173,174,How critical is SQL knowledge in data engineering?,How can I lose weight naturally without supplements?,0
+88,175,176,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+89,177,178,How critical is SQL knowledge in data engineering?,How does artificial intelligence differ from machine learning?,0
+90,179,180,What makes SQL essential for data engineers?,How critical is SQL knowledge in data engineering?,1
+91,181,182,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+92,183,184,Where should a beginner start investing money?,What are the best investment options for beginners?,1
+93,185,186,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+94,187,188,Which is the best laptop for data science in 2025?,What are the top laptops recommended for data science work?,1
+95,189,190,How do I prepare for data analyst interviews?,What are the best investment options for beginners?,0
+96,191,192,How does artificial intelligence differ from machine learning?,What is the difference between AI and machine learning?,1
+97,193,194,What is the capital of France?,What is the population of Germany?,0
+98,195,196,How do I lose weight fast using natural methods?,How can I lose weight naturally without supplements?,1
+99,197,198,How can I lose weight naturally without supplements?,What is the difference between AI and machine learning?,0
+100,199,200,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+101,201,202,What is the best way to crack a data analyst interview?,How do I start investing as a complete beginner?,0
+102,203,204,How critical is SQL knowledge in data engineering?,What makes SQL essential for data engineers?,1
+103,205,206,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+104,207,208,Where should a beginner start investing money?,What are the best investment options for beginners?,1
+105,209,210,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+106,211,212,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+107,213,214,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+108,215,216,How can I lose weight naturally without supplements?,What are natural ways to reduce body weight safely?,1
+109,217,218,How do I improve my English speaking skills?,How can I lose weight naturally without supplements?,0
+110,219,220,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+111,221,222,Can someone explain AI vs ML in simple terms?,How can I lose weight naturally without supplements?,0
+112,223,224,How do I improve my English speaking skills?,How can I practice speaking English more effectively?,1
+113,225,226,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+114,227,228,What is the difference between AI and machine learning?,Can someone explain AI vs ML in simple terms?,1
+115,229,230,Can someone explain AI vs ML in simple terms?,What is the best way to become fluent in spoken English?,0
+116,231,232,How do I prepare for data analyst interviews?,How should I study for an entry-level data analyst role?,1
+117,233,234,How do I prepare for data analyst interviews?,Why is SQL important for data engineering?,0
+118,235,236,How does artificial intelligence differ from machine learning?,What is the difference between AI and machine learning?,1
+119,237,238,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+120,239,240,How do I improve my English speaking skills?,What is the best way to become fluent in spoken English?,1
+121,241,242,What are the best investment options for beginners?,How do I file income tax returns online?,0
+122,243,244,How does artificial intelligence differ from machine learning?,What is the difference between AI and machine learning?,1
+123,245,246,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+124,247,248,What is the best way to become fluent in spoken English?,How can I practice speaking English more effectively?,1
+125,249,250,How do I lose weight fast using natural methods?,How should I study for an entry-level data analyst role?,0
+126,251,252,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+127,253,254,Which is the best laptop for data science in 2025?,How should I study for an entry-level data analyst role?,0
+128,255,256,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+129,257,258,How does artificial intelligence differ from machine learning?,Where should a beginner start investing money?,0
+130,259,260,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+131,261,262,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+132,263,264,What is the fastest way to learn Python?,What are the best ways to learn Python fast?,1
+133,265,266,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+134,267,268,Can someone explain AI vs ML in simple terms?,What is the difference between AI and machine learning?,1
+135,269,270,What are natural ways to reduce body weight safely?,How do I start investing as a complete beginner?,0
+136,271,272,What is the best way to become fluent in spoken English?,How can I practice speaking English more effectively?,1
+137,273,274,What is the best way to crack a data analyst interview?,What are the top laptops recommended for data science work?,0
+138,275,276,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+139,277,278,How do I lose weight fast using natural methods?,Why is SQL important for data engineering?,0
+140,279,280,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+141,281,282,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+142,283,284,How does artificial intelligence differ from machine learning?,Can someone explain AI vs ML in simple terms?,1
+143,285,286,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+144,287,288,How do I start investing as a complete beginner?,What are the best investment options for beginners?,1
+145,289,290,How do I lose weight fast using natural methods?,How do I start investing as a complete beginner?,0
+146,291,292,What is the difference between AI and machine learning?,Can someone explain AI vs ML in simple terms?,1
+147,293,294,Why is SQL important for data engineering?,How do I improve my English speaking skills?,0
+148,295,296,How can I learn Python programming quickly?,What are the best ways to learn Python fast?,1
+149,297,298,What laptop should I buy for machine learning and data science?,How critical is SQL knowledge in data engineering?,0
+150,299,300,How critical is SQL knowledge in data engineering?,What makes SQL essential for data engineers?,1
+151,301,302,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+152,303,304,How should I study for an entry-level data analyst role?,How do I prepare for data analyst interviews?,1
+153,305,306,What laptop should I buy for machine learning and data science?,How do I improve my English speaking skills?,0
+154,307,308,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+155,309,310,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+156,311,312,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+157,313,314,How does artificial intelligence differ from machine learning?,How can I practice speaking English more effectively?,0
+158,315,316,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+159,317,318,Where should a beginner start investing money?,Why is SQL important for data engineering?,0
+160,319,320,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+161,321,322,How can I lose weight naturally without supplements?,How critical is SQL knowledge in data engineering?,0
+162,323,324,How can I lose weight naturally without supplements?,What are natural ways to reduce body weight safely?,1
+163,325,326,What is the capital of France?,What is the population of Germany?,0
+164,327,328,Which is the best laptop for data science in 2025?,What are the top laptops recommended for data science work?,1
+165,329,330,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+166,331,332,Why is SQL important for data engineering?,What makes SQL essential for data engineers?,1
+167,333,334,What is the capital of France?,What is the population of Germany?,0
+168,335,336,Where should a beginner start investing money?,What are the best investment options for beginners?,1
+169,337,338,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+170,339,340,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+171,341,342,How do I improve my English speaking skills?,What makes SQL essential for data engineers?,0
+172,343,344,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+173,345,346,Why is SQL important for data engineering?,Where should a beginner start investing money?,0
+174,347,348,What is the best way to become fluent in spoken English?,How do I improve my English speaking skills?,1
+175,349,350,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+176,351,352,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+177,353,354,How can I learn Python programming quickly?,Why is SQL important for data engineering?,0
+178,355,356,How do I improve my English speaking skills?,What is the best way to become fluent in spoken English?,1
+179,357,358,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+180,359,360,What is the best way to become fluent in spoken English?,How do I improve my English speaking skills?,1
+181,361,362,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+182,363,364,What is the best way to become fluent in spoken English?,How can I practice speaking English more effectively?,1
+183,365,366,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+184,367,368,What are the best investment options for beginners?,How do I start investing as a complete beginner?,1
+185,369,370,Can someone explain AI vs ML in simple terms?,Which is the best laptop for data science in 2025?,0
+186,371,372,How can I learn Python programming quickly?,What are the best ways to learn Python fast?,1
+187,373,374,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+188,375,376,How do I prepare for data analyst interviews?,How should I study for an entry-level data analyst role?,1
+189,377,378,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+190,379,380,What makes SQL essential for data engineers?,How critical is SQL knowledge in data engineering?,1
+191,381,382,How should I study for an entry-level data analyst role?,How do I lose weight fast using natural methods?,0
+192,383,384,Which is the best laptop for data science in 2025?,What laptop should I buy for machine learning and data science?,1
+193,385,386,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+194,387,388,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+195,389,390,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+196,391,392,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+197,393,394,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+198,395,396,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+199,397,398,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+200,399,400,What is the difference between AI and machine learning?,How does artificial intelligence differ from machine learning?,1
+201,401,402,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+202,403,404,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+203,405,406,What are the best investment options for beginners?,How does artificial intelligence differ from machine learning?,0
+204,407,408,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+205,409,410,Where should a beginner start investing money?,How critical is SQL knowledge in data engineering?,0
+206,411,412,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+207,413,414,What laptop should I buy for machine learning and data science?,How do I prepare for data analyst interviews?,0
+208,415,416,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+209,417,418,What are the best investment options for beginners?,How do I file income tax returns online?,0
+210,419,420,What is the difference between AI and machine learning?,How does artificial intelligence differ from machine learning?,1
+211,421,422,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+212,423,424,How does artificial intelligence differ from machine learning?,Can someone explain AI vs ML in simple terms?,1
+213,425,426,Why is SQL important for data engineering?,What are the best ways to learn Python fast?,0
+214,427,428,How do I start investing as a complete beginner?,What are the best investment options for beginners?,1
+215,429,430,What are the best investment options for beginners?,Why is SQL important for data engineering?,0
+216,431,432,How can I lose weight naturally without supplements?,What are natural ways to reduce body weight safely?,1
+217,433,434,How do I lose weight fast using natural methods?,How does artificial intelligence differ from machine learning?,0
+218,435,436,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+219,437,438,What is the capital of France?,What is the population of Germany?,0
+220,439,440,How does artificial intelligence differ from machine learning?,Can someone explain AI vs ML in simple terms?,1
+221,441,442,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+222,443,444,Why is SQL important for data engineering?,How critical is SQL knowledge in data engineering?,1
+223,445,446,What is the capital of France?,What is the population of Germany?,0
+224,447,448,How do I prepare for data analyst interviews?,How should I study for an entry-level data analyst role?,1
+225,449,450,How do I lose weight fast using natural methods?,Can someone explain AI vs ML in simple terms?,0
+226,451,452,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+227,453,454,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+228,455,456,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+229,457,458,How do I prepare for data analyst interviews?,What are the best investment options for beginners?,0
+230,459,460,How do I lose weight fast using natural methods?,How can I lose weight naturally without supplements?,1
+231,461,462,What are the best investment options for beginners?,How do I master Python in a short time?,0
+232,463,464,Where should a beginner start investing money?,How do I start investing as a complete beginner?,1
+233,465,466,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+234,467,468,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+235,469,470,How do I improve my English speaking skills?,How critical is SQL knowledge in data engineering?,0
+236,471,472,What is the fastest way to learn Python?,How can I learn Python programming quickly?,1
+237,473,474,How can I lose weight naturally without supplements?,How can I learn Python programming quickly?,0
+238,475,476,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+239,477,478,What is the best way to become fluent in spoken English?,What makes SQL essential for data engineers?,0
+240,479,480,What is the best way to become fluent in spoken English?,How do I improve my English speaking skills?,1
+241,481,482,Which is the best laptop for data science in 2025?,How can I practice speaking English more effectively?,0
+242,483,484,What makes SQL essential for data engineers?,Why is SQL important for data engineering?,1
+243,485,486,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+244,487,488,Which is the best laptop for data science in 2025?,What are the top laptops recommended for data science work?,1
+245,489,490,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+246,491,492,Where should a beginner start investing money?,What are the best investment options for beginners?,1
+247,493,494,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+248,495,496,What are the best investment options for beginners?,How do I start investing as a complete beginner?,1
+249,497,498,Why is SQL important for data engineering?,How do I start investing as a complete beginner?,0
+250,499,500,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+251,501,502,How do I prepare for data analyst interviews?,What is the fastest way to learn Python?,0
+252,503,504,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+253,505,506,What are the best investment options for beginners?,How do I file income tax returns online?,0
+254,507,508,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+255,509,510,What are the best investment options for beginners?,How critical is SQL knowledge in data engineering?,0
+256,511,512,What are the best ways to learn Python fast?,How do I master Python in a short time?,1
+257,513,514,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+258,515,516,How can I learn Python programming quickly?,What are the best ways to learn Python fast?,1
+259,517,518,How do I master Python in a short time?,How can I practice speaking English more effectively?,0
+260,519,520,What is the fastest way to learn Python?,What are the best ways to learn Python fast?,1
+261,521,522,What are the best investment options for beginners?,How should I study for an entry-level data analyst role?,0
+262,523,524,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+263,525,526,Where should a beginner start investing money?,What is the best way to crack a data analyst interview?,0
+264,527,528,Can someone explain AI vs ML in simple terms?,What is the difference between AI and machine learning?,1
+265,529,530,Can someone explain AI vs ML in simple terms?,What makes SQL essential for data engineers?,0
+266,531,532,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+267,533,534,How can I learn Python programming quickly?,What makes SQL essential for data engineers?,0
+268,535,536,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+269,537,538,How can I practice speaking English more effectively?,What are the best investment options for beginners?,0
+270,539,540,Where should a beginner start investing money?,What are the best investment options for beginners?,1
+271,541,542,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+272,543,544,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+273,545,546,How critical is SQL knowledge in data engineering?,How do I prepare for data analyst interviews?,0
+274,547,548,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+275,549,550,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+276,551,552,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+277,553,554,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+278,555,556,How do I improve my English speaking skills?,How can I practice speaking English more effectively?,1
+279,557,558,Which is the best laptop for data science in 2025?,How critical is SQL knowledge in data engineering?,0
+280,559,560,What is the best way to crack a data analyst interview?,How should I study for an entry-level data analyst role?,1
+281,561,562,What are natural ways to reduce body weight safely?,What makes SQL essential for data engineers?,0
+282,563,564,What makes SQL essential for data engineers?,Why is SQL important for data engineering?,1
+283,565,566,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+284,567,568,How do I prepare for data analyst interviews?,What is the best way to crack a data analyst interview?,1
+285,569,570,How can I practice speaking English more effectively?,What is the best way to crack a data analyst interview?,0
+286,571,572,How do I master Python in a short time?,What are the best ways to learn Python fast?,1
+287,573,574,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+288,575,576,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+289,577,578,Can someone explain AI vs ML in simple terms?,How should I study for an entry-level data analyst role?,0
+290,579,580,What is the best way to become fluent in spoken English?,How can I practice speaking English more effectively?,1
+291,581,582,What makes SQL essential for data engineers?,How can I lose weight naturally without supplements?,0
+292,583,584,How do I improve my English speaking skills?,What is the best way to become fluent in spoken English?,1
+293,585,586,How can I practice speaking English more effectively?,How critical is SQL knowledge in data engineering?,0
+294,587,588,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+295,589,590,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+296,591,592,What is the difference between AI and machine learning?,How does artificial intelligence differ from machine learning?,1
+297,593,594,What are the best investment options for beginners?,How do I file income tax returns online?,0
+298,595,596,What is the fastest way to learn Python?,What are the best ways to learn Python fast?,1
+299,597,598,What is the best way to crack a data analyst interview?,How do I master Python in a short time?,0
+300,599,600,Can someone explain AI vs ML in simple terms?,How does artificial intelligence differ from machine learning?,1
+301,601,602,Can someone explain AI vs ML in simple terms?,How can I practice speaking English more effectively?,0
+302,603,604,What is the best way to become fluent in spoken English?,How can I practice speaking English more effectively?,1
+303,605,606,How can I learn Python programming quickly?,How can I lose weight naturally without supplements?,0
+304,607,608,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+305,609,610,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+306,611,612,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+307,613,614,How do I master Python in a short time?,What are the best investment options for beginners?,0
+308,615,616,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+309,617,618,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+310,619,620,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+311,621,622,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+312,623,624,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+313,625,626,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+314,627,628,How do I prepare for data analyst interviews?,What is the best way to crack a data analyst interview?,1
+315,629,630,How do I start investing as a complete beginner?,How do I prepare for data analyst interviews?,0
+316,631,632,Where should a beginner start investing money?,What are the best investment options for beginners?,1
+317,633,634,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+318,635,636,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+319,637,638,Where should a beginner start investing money?,How do I improve my English speaking skills?,0
+320,639,640,What is the best way to become fluent in spoken English?,How do I improve my English speaking skills?,1
+321,641,642,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+322,643,644,Can someone explain AI vs ML in simple terms?,How does artificial intelligence differ from machine learning?,1
+323,645,646,How do I lose weight fast using natural methods?,What are the best ways to learn Python fast?,0
+324,647,648,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+325,649,650,Where should a beginner start investing money?,How do I improve my English speaking skills?,0
+326,651,652,What is the difference between AI and machine learning?,Can someone explain AI vs ML in simple terms?,1
+327,653,654,How do I prepare for data analyst interviews?,Can someone explain AI vs ML in simple terms?,0
+328,655,656,How do I master Python in a short time?,What is the fastest way to learn Python?,1
+329,657,658,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+330,659,660,How do I prepare for data analyst interviews?,What is the best way to crack a data analyst interview?,1
+331,661,662,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+332,663,664,How do I prepare for data analyst interviews?,How should I study for an entry-level data analyst role?,1
+333,665,666,Can someone explain AI vs ML in simple terms?,What are natural ways to reduce body weight safely?,0
+334,667,668,What is the best way to crack a data analyst interview?,How should I study for an entry-level data analyst role?,1
+335,669,670,What are natural ways to reduce body weight safely?,What is the difference between AI and machine learning?,0
+336,671,672,What are the best investment options for beginners?,How do I start investing as a complete beginner?,1
+337,673,674,How critical is SQL knowledge in data engineering?,How can I practice speaking English more effectively?,0
+338,675,676,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+339,677,678,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+340,679,680,How do I master Python in a short time?,What are the best ways to learn Python fast?,1
+341,681,682,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+342,683,684,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+343,685,686,Can someone explain AI vs ML in simple terms?,What is the fastest way to learn Python?,0
+344,687,688,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+345,689,690,Why is SQL important for data engineering?,Can someone explain AI vs ML in simple terms?,0
+346,691,692,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+347,693,694,Which is the best laptop for data science in 2025?,What are the best investment options for beginners?,0
+348,695,696,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+349,697,698,What is the capital of France?,What is the population of Germany?,0
+350,699,700,What is the best way to crack a data analyst interview?,How should I study for an entry-level data analyst role?,1
+351,701,702,What is the capital of France?,What is the population of Germany?,0
+352,703,704,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+353,705,706,What laptop should I buy for machine learning and data science?,How can I practice speaking English more effectively?,0
+354,707,708,What is the best way to become fluent in spoken English?,How do I improve my English speaking skills?,1
+355,709,710,What makes SQL essential for data engineers?,What are the best investment options for beginners?,0
+356,711,712,What is the difference between AI and machine learning?,How does artificial intelligence differ from machine learning?,1
+357,713,714,How does artificial intelligence differ from machine learning?,How do I master Python in a short time?,0
+358,715,716,Why is SQL important for data engineering?,What makes SQL essential for data engineers?,1
+359,717,718,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+360,719,720,How can I learn Python programming quickly?,What is the fastest way to learn Python?,1
+361,721,722,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+362,723,724,Why is SQL important for data engineering?,How critical is SQL knowledge in data engineering?,1
+363,725,726,Why is SQL important for data engineering?,How should I study for an entry-level data analyst role?,0
+364,727,728,How do I master Python in a short time?,How can I learn Python programming quickly?,1
+365,729,730,How can I lose weight naturally without supplements?,How do I improve my English speaking skills?,0
+366,731,732,What is the fastest way to learn Python?,How can I learn Python programming quickly?,1
+367,733,734,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+368,735,736,What is the difference between AI and machine learning?,Can someone explain AI vs ML in simple terms?,1
+369,737,738,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+370,739,740,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+371,741,742,Where should a beginner start investing money?,How critical is SQL knowledge in data engineering?,0
+372,743,744,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+373,745,746,How do I master Python in a short time?,How does artificial intelligence differ from machine learning?,0
+374,747,748,How can I learn Python programming quickly?,What is the fastest way to learn Python?,1
+375,749,750,How do I improve my English speaking skills?,How does artificial intelligence differ from machine learning?,0
+376,751,752,What are the best investment options for beginners?,How do I start investing as a complete beginner?,1
+377,753,754,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+378,755,756,Which is the best laptop for data science in 2025?,What laptop should I buy for machine learning and data science?,1
+379,757,758,Can someone explain AI vs ML in simple terms?,How critical is SQL knowledge in data engineering?,0
+380,759,760,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+381,761,762,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+382,763,764,What makes SQL essential for data engineers?,How critical is SQL knowledge in data engineering?,1
+383,765,766,What is the best way to become fluent in spoken English?,What is the best way to crack a data analyst interview?,0
+384,767,768,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+385,769,770,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+386,771,772,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+387,773,774,What are the best investment options for beginners?,How can I learn Python programming quickly?,0
+388,775,776,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+389,777,778,What is the difference between AI and machine learning?,How can I practice speaking English more effectively?,0
+390,779,780,How do I master Python in a short time?,What are the best ways to learn Python fast?,1
+391,781,782,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+392,783,784,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+393,785,786,How can I lose weight naturally without supplements?,How should I study for an entry-level data analyst role?,0
+394,787,788,Why is SQL important for data engineering?,What makes SQL essential for data engineers?,1
+395,789,790,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+396,791,792,Can someone explain AI vs ML in simple terms?,How does artificial intelligence differ from machine learning?,1
+397,793,794,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+398,795,796,What makes SQL essential for data engineers?,Why is SQL important for data engineering?,1
+399,797,798,How can I lose weight naturally without supplements?,How do I master Python in a short time?,0
+400,799,800,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+401,801,802,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+402,803,804,How do I improve my English speaking skills?,How can I practice speaking English more effectively?,1
+403,805,806,What is the fastest way to learn Python?,Where should a beginner start investing money?,0
+404,807,808,What is the best way to become fluent in spoken English?,How can I practice speaking English more effectively?,1
+405,809,810,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+406,811,812,Can someone explain AI vs ML in simple terms?,What is the difference between AI and machine learning?,1
+407,813,814,How should I study for an entry-level data analyst role?,Which is the best laptop for data science in 2025?,0
+408,815,816,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+409,817,818,Where should a beginner start investing money?,What are natural ways to reduce body weight safely?,0
+410,819,820,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+411,821,822,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+412,823,824,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+413,825,826,How can I lose weight naturally without supplements?,What are the best ways to learn Python fast?,0
+414,827,828,How can I learn Python programming quickly?,What are the best ways to learn Python fast?,1
+415,829,830,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+416,831,832,What is the best way to crack a data analyst interview?,How should I study for an entry-level data analyst role?,1
+417,833,834,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+418,835,836,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+419,837,838,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+420,839,840,How critical is SQL knowledge in data engineering?,What makes SQL essential for data engineers?,1
+421,841,842,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+422,843,844,How do I improve my English speaking skills?,What is the best way to become fluent in spoken English?,1
+423,845,846,How does artificial intelligence differ from machine learning?,How do I lose weight fast using natural methods?,0
+424,847,848,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+425,849,850,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+426,851,852,How do I master Python in a short time?,How can I learn Python programming quickly?,1
+427,853,854,How do I start investing as a complete beginner?,What is the best way to become fluent in spoken English?,0
+428,855,856,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+429,857,858,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+430,859,860,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+431,861,862,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+432,863,864,What is the difference between AI and machine learning?,How does artificial intelligence differ from machine learning?,1
+433,865,866,What are the top laptops recommended for data science work?,How can I lose weight naturally without supplements?,0
+434,867,868,What makes SQL essential for data engineers?,How critical is SQL knowledge in data engineering?,1
+435,869,870,How do I prepare for data analyst interviews?,Which is the best laptop for data science in 2025?,0
+436,871,872,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+437,873,874,What are the top laptops recommended for data science work?,Where should a beginner start investing money?,0
+438,875,876,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+439,877,878,Can someone explain AI vs ML in simple terms?,What is the best way to become fluent in spoken English?,0
+440,879,880,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+441,881,882,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+442,883,884,How do I lose weight fast using natural methods?,How can I lose weight naturally without supplements?,1
+443,885,886,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+444,887,888,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+445,889,890,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+446,891,892,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+447,893,894,How can I practice speaking English more effectively?,How critical is SQL knowledge in data engineering?,0
+448,895,896,What are the best ways to learn Python fast?,How do I master Python in a short time?,1
+449,897,898,How does artificial intelligence differ from machine learning?,How do I lose weight fast using natural methods?,0
+450,899,900,How do I prepare for data analyst interviews?,What is the best way to crack a data analyst interview?,1
+451,901,902,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+452,903,904,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+453,905,906,What are the best investment options for beginners?,How do I file income tax returns online?,0
+454,907,908,How do I start investing as a complete beginner?,What are the best investment options for beginners?,1
+455,909,910,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+456,911,912,What is the best way to become fluent in spoken English?,How can I practice speaking English more effectively?,1
+457,913,914,How do I master Python in a short time?,How do I improve my English speaking skills?,0
+458,915,916,What is the difference between AI and machine learning?,How does artificial intelligence differ from machine learning?,1
+459,917,918,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+460,919,920,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+461,921,922,What is the best way to crack a data analyst interview?,How do I start investing as a complete beginner?,0
+462,923,924,How do I improve my English speaking skills?,How can I practice speaking English more effectively?,1
+463,925,926,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+464,927,928,What is the difference between AI and machine learning?,Can someone explain AI vs ML in simple terms?,1
+465,929,930,What is the best way to become fluent in spoken English?,How can I lose weight naturally without supplements?,0
+466,931,932,How does artificial intelligence differ from machine learning?,What is the difference between AI and machine learning?,1
+467,933,934,How does artificial intelligence differ from machine learning?,How do I improve my English speaking skills?,0
+468,935,936,Why is SQL important for data engineering?,How critical is SQL knowledge in data engineering?,1
+469,937,938,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+470,939,940,How do I master Python in a short time?,What are the best ways to learn Python fast?,1
+471,941,942,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+472,943,944,How do I prepare for data analyst interviews?,How should I study for an entry-level data analyst role?,1
+473,945,946,What is the best way to crack a data analyst interview?,What is the difference between AI and machine learning?,0
+474,947,948,What is the best way to become fluent in spoken English?,How do I improve my English speaking skills?,1
+475,949,950,How do I lose weight fast using natural methods?,What is the best way to become fluent in spoken English?,0
+476,951,952,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+477,953,954,What are the best investment options for beginners?,How do I file income tax returns online?,0
+478,955,956,What makes SQL essential for data engineers?,How critical is SQL knowledge in data engineering?,1
+479,957,958,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+480,959,960,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+481,961,962,How critical is SQL knowledge in data engineering?,How do I improve my English speaking skills?,0
+482,963,964,How can I lose weight naturally without supplements?,What are natural ways to reduce body weight safely?,1
+483,965,966,What are the top laptops recommended for data science work?,What is the difference between AI and machine learning?,0
+484,967,968,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+485,969,970,What is the capital of France?,What is the population of Germany?,0
+486,971,972,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+487,973,974,What makes SQL essential for data engineers?,What is the best way to become fluent in spoken English?,0
+488,975,976,What are the best ways to learn Python fast?,How can I learn Python programming quickly?,1
+489,977,978,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+490,979,980,What makes SQL essential for data engineers?,Why is SQL important for data engineering?,1
+491,981,982,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+492,983,984,What is the difference between AI and machine learning?,How does artificial intelligence differ from machine learning?,1
+493,985,986,What is the best way to crack a data analyst interview?,What are the best ways to learn Python fast?,0
+494,987,988,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+495,989,990,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+496,991,992,Which is the best laptop for data science in 2025?,What laptop should I buy for machine learning and data science?,1
+497,993,994,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+498,995,996,How do I improve my English speaking skills?,What is the best way to become fluent in spoken English?,1
+499,997,998,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+500,999,1000,What is the fastest way to learn Python?,What are the best ways to learn Python fast?,1
+501,1001,1002,What are the best investment options for beginners?,What are the best ways to learn Python fast?,0
+502,1003,1004,What is the fastest way to learn Python?,How do I master Python in a short time?,1
+503,1005,1006,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+504,1007,1008,How do I master Python in a short time?,How can I learn Python programming quickly?,1
+505,1009,1010,How should I study for an entry-level data analyst role?,What is the difference between AI and machine learning?,0
+506,1011,1012,What is the difference between AI and machine learning?,Can someone explain AI vs ML in simple terms?,1
+507,1013,1014,What are the best investment options for beginners?,How do I file income tax returns online?,0
+508,1015,1016,What are the best ways to learn Python fast?,What is the fastest way to learn Python?,1
+509,1017,1018,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+510,1019,1020,What is the difference between AI and machine learning?,How does artificial intelligence differ from machine learning?,1
+511,1021,1022,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+512,1023,1024,What is the difference between AI and machine learning?,Can someone explain AI vs ML in simple terms?,1
+513,1025,1026,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+514,1027,1028,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+515,1029,1030,What are the best investment options for beginners?,What is the difference between AI and machine learning?,0
+516,1031,1032,What are the top laptops recommended for data science work?,What laptop should I buy for machine learning and data science?,1
+517,1033,1034,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+518,1035,1036,What is the fastest way to learn Python?,How can I learn Python programming quickly?,1
+519,1037,1038,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+520,1039,1040,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+521,1041,1042,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+522,1043,1044,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+523,1045,1046,What is the difference between AI and machine learning?,What is the best way to crack a data analyst interview?,0
+524,1047,1048,What is the best way to become fluent in spoken English?,How can I practice speaking English more effectively?,1
+525,1049,1050,How do I improve my English speaking skills?,What is the best way to crack a data analyst interview?,0
+526,1051,1052,Where should a beginner start investing money?,How do I start investing as a complete beginner?,1
+527,1053,1054,What is the best way to become fluent in spoken English?,What is the fastest way to learn Python?,0
+528,1055,1056,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+529,1057,1058,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+530,1059,1060,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+531,1061,1062,What are the best investment options for beginners?,How do I file income tax returns online?,0
+532,1063,1064,How does artificial intelligence differ from machine learning?,What is the difference between AI and machine learning?,1
+533,1065,1066,How does artificial intelligence differ from machine learning?,What are natural ways to reduce body weight safely?,0
+534,1067,1068,How can I learn Python programming quickly?,How do I master Python in a short time?,1
+535,1069,1070,Can someone explain AI vs ML in simple terms?,How do I lose weight fast using natural methods?,0
+536,1071,1072,How do I prepare for data analyst interviews?,How should I study for an entry-level data analyst role?,1
+537,1073,1074,What are the best investment options for beginners?,How can I learn Python programming quickly?,0
+538,1075,1076,How critical is SQL knowledge in data engineering?,What makes SQL essential for data engineers?,1
+539,1077,1078,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+540,1079,1080,What is the fastest way to learn Python?,How do I master Python in a short time?,1
+541,1081,1082,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+542,1083,1084,How does artificial intelligence differ from machine learning?,What is the difference between AI and machine learning?,1
+543,1085,1086,How does artificial intelligence differ from machine learning?,How critical is SQL knowledge in data engineering?,0
+544,1087,1088,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+545,1089,1090,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+546,1091,1092,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+547,1093,1094,What laptop should I buy for machine learning and data science?,How should I study for an entry-level data analyst role?,0
+548,1095,1096,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+549,1097,1098,What are the best investment options for beginners?,Which is the best laptop for data science in 2025?,0
+550,1099,1100,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+551,1101,1102,How do I start investing as a complete beginner?,How do I master Python in a short time?,0
+552,1103,1104,Can someone explain AI vs ML in simple terms?,What is the difference between AI and machine learning?,1
+553,1105,1106,How can I lose weight naturally without supplements?,How should I study for an entry-level data analyst role?,0
+554,1107,1108,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+555,1109,1110,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+556,1111,1112,How do I prepare for data analyst interviews?,What is the best way to crack a data analyst interview?,1
+557,1113,1114,What is the capital of France?,What is the population of Germany?,0
+558,1115,1116,How does artificial intelligence differ from machine learning?,What is the difference between AI and machine learning?,1
+559,1117,1118,What laptop should I buy for machine learning and data science?,What are the best ways to learn Python fast?,0
+560,1119,1120,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+561,1121,1122,What laptop should I buy for machine learning and data science?,How do I start investing as a complete beginner?,0
+562,1123,1124,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+563,1125,1126,Can someone explain AI vs ML in simple terms?,What are the top laptops recommended for data science work?,0
+564,1127,1128,How do I prepare for data analyst interviews?,What is the best way to crack a data analyst interview?,1
+565,1129,1130,How can I learn Python programming quickly?,How can I practice speaking English more effectively?,0
+566,1131,1132,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+567,1133,1134,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+568,1135,1136,Can someone explain AI vs ML in simple terms?,How does artificial intelligence differ from machine learning?,1
+569,1137,1138,How do I lose weight fast using natural methods?,What are the top laptops recommended for data science work?,0
+570,1139,1140,How can I lose weight naturally without supplements?,What are natural ways to reduce body weight safely?,1
+571,1141,1142,What are the top laptops recommended for data science work?,How can I lose weight naturally without supplements?,0
+572,1143,1144,How do I prepare for data analyst interviews?,What is the best way to crack a data analyst interview?,1
+573,1145,1146,How can I learn Python programming quickly?,How do I improve my English speaking skills?,0
+574,1147,1148,How do I master Python in a short time?,What are the best ways to learn Python fast?,1
+575,1149,1150,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+576,1151,1152,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+577,1153,1154,What is the capital of France?,What is the population of Germany?,0
+578,1155,1156,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+579,1157,1158,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+580,1159,1160,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+581,1161,1162,What is the best way to crack a data analyst interview?,What makes SQL essential for data engineers?,0
+582,1163,1164,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+583,1165,1166,Can someone explain AI vs ML in simple terms?,What is the best way to become fluent in spoken English?,0
+584,1167,1168,How does artificial intelligence differ from machine learning?,What is the difference between AI and machine learning?,1
+585,1169,1170,Which is the best laptop for data science in 2025?,What is the best way to crack a data analyst interview?,0
+586,1171,1172,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+587,1173,1174,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+588,1175,1176,How do I master Python in a short time?,What is the fastest way to learn Python?,1
+589,1177,1178,How do I improve my English speaking skills?,What laptop should I buy for machine learning and data science?,0
+590,1179,1180,What is the difference between AI and machine learning?,Can someone explain AI vs ML in simple terms?,1
+591,1181,1182,What is the capital of France?,What is the population of Germany?,0
+592,1183,1184,Where should a beginner start investing money?,How do I start investing as a complete beginner?,1
+593,1185,1186,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+594,1187,1188,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+595,1189,1190,What makes SQL essential for data engineers?,How can I lose weight naturally without supplements?,0
+596,1191,1192,How do I master Python in a short time?,What is the fastest way to learn Python?,1
+597,1193,1194,How do I start investing as a complete beginner?,How do I prepare for data analyst interviews?,0
+598,1195,1196,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+599,1197,1198,How does artificial intelligence differ from machine learning?,What is the best way to become fluent in spoken English?,0
+600,1199,1200,What are the best ways to learn Python fast?,How can I learn Python programming quickly?,1
+601,1201,1202,How critical is SQL knowledge in data engineering?,What is the best way to crack a data analyst interview?,0
+602,1203,1204,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+603,1205,1206,How do I lose weight fast using natural methods?,How can I practice speaking English more effectively?,0
+604,1207,1208,Which is the best laptop for data science in 2025?,What are the top laptops recommended for data science work?,1
+605,1209,1210,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+606,1211,1212,What is the difference between AI and machine learning?,Can someone explain AI vs ML in simple terms?,1
+607,1213,1214,How do I improve my English speaking skills?,How can I lose weight naturally without supplements?,0
+608,1215,1216,What is the fastest way to learn Python?,How do I master Python in a short time?,1
+609,1217,1218,What are the best investment options for beginners?,How do I file income tax returns online?,0
+610,1219,1220,What are the best investment options for beginners?,How do I start investing as a complete beginner?,1
+611,1221,1222,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+612,1223,1224,What is the difference between AI and machine learning?,How does artificial intelligence differ from machine learning?,1
+613,1225,1226,What are natural ways to reduce body weight safely?,How do I start investing as a complete beginner?,0
+614,1227,1228,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+615,1229,1230,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+616,1231,1232,How does artificial intelligence differ from machine learning?,What is the difference between AI and machine learning?,1
+617,1233,1234,How do I lose weight fast using natural methods?,How can I practice speaking English more effectively?,0
+618,1235,1236,What are the best ways to learn Python fast?,What is the fastest way to learn Python?,1
+619,1237,1238,Why is SQL important for data engineering?,Can someone explain AI vs ML in simple terms?,0
+620,1239,1240,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+621,1241,1242,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+622,1243,1244,How can I learn Python programming quickly?,What are the best ways to learn Python fast?,1
+623,1245,1246,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+624,1247,1248,How do I improve my English speaking skills?,What is the best way to become fluent in spoken English?,1
+625,1249,1250,How can I practice speaking English more effectively?,What are natural ways to reduce body weight safely?,0
+626,1251,1252,What is the fastest way to learn Python?,How do I master Python in a short time?,1
+627,1253,1254,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+628,1255,1256,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+629,1257,1258,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+630,1259,1260,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+631,1261,1262,What are natural ways to reduce body weight safely?,What are the best investment options for beginners?,0
+632,1263,1264,What makes SQL essential for data engineers?,How critical is SQL knowledge in data engineering?,1
+633,1265,1266,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+634,1267,1268,How do I lose weight fast using natural methods?,How can I lose weight naturally without supplements?,1
+635,1269,1270,Where should a beginner start investing money?,What is the best way to crack a data analyst interview?,0
+636,1271,1272,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+637,1273,1274,What is the best way to become fluent in spoken English?,Why is SQL important for data engineering?,0
+638,1275,1276,How can I lose weight naturally without supplements?,What are natural ways to reduce body weight safely?,1
+639,1277,1278,What laptop should I buy for machine learning and data science?,How should I study for an entry-level data analyst role?,0
+640,1279,1280,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+641,1281,1282,What is the capital of France?,What is the population of Germany?,0
+642,1283,1284,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+643,1285,1286,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+644,1287,1288,Why is SQL important for data engineering?,How critical is SQL knowledge in data engineering?,1
+645,1289,1290,Why is SQL important for data engineering?,What is the difference between AI and machine learning?,0
+646,1291,1292,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+647,1293,1294,Which is the best laptop for data science in 2025?,What is the difference between AI and machine learning?,0
+648,1295,1296,What is the best way to crack a data analyst interview?,How should I study for an entry-level data analyst role?,1
+649,1297,1298,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+650,1299,1300,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+651,1301,1302,What are the top laptops recommended for data science work?,What is the difference between AI and machine learning?,0
+652,1303,1304,What is the fastest way to learn Python?,What are the best ways to learn Python fast?,1
+653,1305,1306,What is the best way to crack a data analyst interview?,What are the best ways to learn Python fast?,0
+654,1307,1308,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+655,1309,1310,How can I learn Python programming quickly?,What is the best way to crack a data analyst interview?,0
+656,1311,1312,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+657,1313,1314,How should I study for an entry-level data analyst role?,What is the best way to become fluent in spoken English?,0
+658,1315,1316,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+659,1317,1318,What are the best investment options for beginners?,How do I file income tax returns online?,0
+660,1319,1320,How do I lose weight fast using natural methods?,How can I lose weight naturally without supplements?,1
+661,1321,1322,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+662,1323,1324,How do I lose weight fast using natural methods?,How can I lose weight naturally without supplements?,1
+663,1325,1326,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+664,1327,1328,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+665,1329,1330,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+666,1331,1332,How do I prepare for data analyst interviews?,What is the best way to crack a data analyst interview?,1
+667,1333,1334,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+668,1335,1336,How do I master Python in a short time?,What is the fastest way to learn Python?,1
+669,1337,1338,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+670,1339,1340,How does artificial intelligence differ from machine learning?,What is the difference between AI and machine learning?,1
+671,1341,1342,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+672,1343,1344,Why is SQL important for data engineering?,How critical is SQL knowledge in data engineering?,1
+673,1345,1346,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+674,1347,1348,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+675,1349,1350,How do I lose weight fast using natural methods?,How do I prepare for data analyst interviews?,0
+676,1351,1352,Why is SQL important for data engineering?,What makes SQL essential for data engineers?,1
+677,1353,1354,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+678,1355,1356,How does artificial intelligence differ from machine learning?,Can someone explain AI vs ML in simple terms?,1
+679,1357,1358,Why is SQL important for data engineering?,How can I practice speaking English more effectively?,0
+680,1359,1360,What are the top laptops recommended for data science work?,What laptop should I buy for machine learning and data science?,1
+681,1361,1362,Can someone explain AI vs ML in simple terms?,How can I learn Python programming quickly?,0
+682,1363,1364,What is the fastest way to learn Python?,How do I master Python in a short time?,1
+683,1365,1366,How should I study for an entry-level data analyst role?,Where should a beginner start investing money?,0
+684,1367,1368,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+685,1369,1370,How do I start investing as a complete beginner?,What are the best ways to learn Python fast?,0
+686,1371,1372,What are the best ways to learn Python fast?,How can I learn Python programming quickly?,1
+687,1373,1374,What are the best investment options for beginners?,How do I lose weight fast using natural methods?,0
+688,1375,1376,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+689,1377,1378,How do I improve my English speaking skills?,How should I study for an entry-level data analyst role?,0
+690,1379,1380,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+691,1381,1382,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+692,1383,1384,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+693,1385,1386,Which is the best laptop for data science in 2025?,What makes SQL essential for data engineers?,0
+694,1387,1388,How do I improve my English speaking skills?,How can I practice speaking English more effectively?,1
+695,1389,1390,What is the best way to become fluent in spoken English?,What is the best way to crack a data analyst interview?,0
+696,1391,1392,What is the best way to become fluent in spoken English?,How do I improve my English speaking skills?,1
+697,1393,1394,What is the best way to crack a data analyst interview?,What is the difference between AI and machine learning?,0
+698,1395,1396,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+699,1397,1398,Why is SQL important for data engineering?,How do I improve my English speaking skills?,0
+700,1399,1400,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+701,1401,1402,What makes SQL essential for data engineers?,What laptop should I buy for machine learning and data science?,0
+702,1403,1404,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+703,1405,1406,What are the top laptops recommended for data science work?,What are the best ways to learn Python fast?,0
+704,1407,1408,What is the fastest way to learn Python?,How can I learn Python programming quickly?,1
+705,1409,1410,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+706,1411,1412,What are the best ways to learn Python fast?,How do I master Python in a short time?,1
+707,1413,1414,How can I learn Python programming quickly?,What laptop should I buy for machine learning and data science?,0
+708,1415,1416,What are the best investment options for beginners?,How do I start investing as a complete beginner?,1
+709,1417,1418,How do I master Python in a short time?,Which is the best laptop for data science in 2025?,0
+710,1419,1420,Can someone explain AI vs ML in simple terms?,How does artificial intelligence differ from machine learning?,1
+711,1421,1422,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+712,1423,1424,What makes SQL essential for data engineers?,How critical is SQL knowledge in data engineering?,1
+713,1425,1426,What is the capital of France?,What is the population of Germany?,0
+714,1427,1428,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+715,1429,1430,What are the best ways to learn Python fast?,How should I study for an entry-level data analyst role?,0
+716,1431,1432,Can someone explain AI vs ML in simple terms?,How does artificial intelligence differ from machine learning?,1
+717,1433,1434,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+718,1435,1436,How do I improve my English speaking skills?,What is the best way to become fluent in spoken English?,1
+719,1437,1438,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+720,1439,1440,How do I lose weight fast using natural methods?,How can I lose weight naturally without supplements?,1
+721,1441,1442,What are the best ways to learn Python fast?,What are natural ways to reduce body weight safely?,0
+722,1443,1444,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+723,1445,1446,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+724,1447,1448,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+725,1449,1450,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+726,1451,1452,How do I master Python in a short time?,What is the fastest way to learn Python?,1
+727,1453,1454,How can I learn Python programming quickly?,How do I improve my English speaking skills?,0
+728,1455,1456,What makes SQL essential for data engineers?,Why is SQL important for data engineering?,1
+729,1457,1458,What is the difference between AI and machine learning?,How do I prepare for data analyst interviews?,0
+730,1459,1460,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+731,1461,1462,How do I start investing as a complete beginner?,What are the top laptops recommended for data science work?,0
+732,1463,1464,What makes SQL essential for data engineers?,Why is SQL important for data engineering?,1
+733,1465,1466,What are natural ways to reduce body weight safely?,How critical is SQL knowledge in data engineering?,0
+734,1467,1468,How does artificial intelligence differ from machine learning?,Can someone explain AI vs ML in simple terms?,1
+735,1469,1470,What are the best investment options for beginners?,How do I file income tax returns online?,0
+736,1471,1472,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+737,1473,1474,How does artificial intelligence differ from machine learning?,What laptop should I buy for machine learning and data science?,0
+738,1475,1476,How do I improve my English speaking skills?,How can I practice speaking English more effectively?,1
+739,1477,1478,What are the best ways to learn Python fast?,What is the best way to crack a data analyst interview?,0
+740,1479,1480,How do I prepare for data analyst interviews?,What is the best way to crack a data analyst interview?,1
+741,1481,1482,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+742,1483,1484,What makes SQL essential for data engineers?,How critical is SQL knowledge in data engineering?,1
+743,1485,1486,What are the best investment options for beginners?,How do I file income tax returns online?,0
+744,1487,1488,Where should a beginner start investing money?,What are the best investment options for beginners?,1
+745,1489,1490,What is the difference between AI and machine learning?,What are the top laptops recommended for data science work?,0
+746,1491,1492,What are the best investment options for beginners?,How do I start investing as a complete beginner?,1
+747,1493,1494,What are the top laptops recommended for data science work?,How do I improve my English speaking skills?,0
+748,1495,1496,What are the best ways to learn Python fast?,How can I learn Python programming quickly?,1
+749,1497,1498,How critical is SQL knowledge in data engineering?,What is the fastest way to learn Python?,0
+750,1499,1500,What is the fastest way to learn Python?,How do I master Python in a short time?,1
+751,1501,1502,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+752,1503,1504,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+753,1505,1506,What is the capital of France?,What is the population of Germany?,0
+754,1507,1508,How do I improve my English speaking skills?,How can I practice speaking English more effectively?,1
+755,1509,1510,What are natural ways to reduce body weight safely?,What are the best investment options for beginners?,0
+756,1511,1512,How do I improve my English speaking skills?,How can I practice speaking English more effectively?,1
+757,1513,1514,How do I prepare for data analyst interviews?,What are the top laptops recommended for data science work?,0
+758,1515,1516,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+759,1517,1518,What laptop should I buy for machine learning and data science?,What is the best way to crack a data analyst interview?,0
+760,1519,1520,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+761,1521,1522,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+762,1523,1524,How can I learn Python programming quickly?,What is the fastest way to learn Python?,1
+763,1525,1526,What is the capital of France?,What is the population of Germany?,0
+764,1527,1528,What are the best investment options for beginners?,How do I start investing as a complete beginner?,1
+765,1529,1530,What laptop should I buy for machine learning and data science?,How critical is SQL knowledge in data engineering?,0
+766,1531,1532,Can someone explain AI vs ML in simple terms?,What is the difference between AI and machine learning?,1
+767,1533,1534,What is the fastest way to learn Python?,What are the top laptops recommended for data science work?,0
+768,1535,1536,Where should a beginner start investing money?,What are the best investment options for beginners?,1
+769,1537,1538,How do I lose weight fast using natural methods?,How do I start investing as a complete beginner?,0
+770,1539,1540,What is the fastest way to learn Python?,What are the best ways to learn Python fast?,1
+771,1541,1542,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+772,1543,1544,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+773,1545,1546,How do I lose weight fast using natural methods?,Which is the best laptop for data science in 2025?,0
+774,1547,1548,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+775,1549,1550,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+776,1551,1552,What are the top laptops recommended for data science work?,What laptop should I buy for machine learning and data science?,1
+777,1553,1554,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+778,1555,1556,Why is SQL important for data engineering?,What makes SQL essential for data engineers?,1
+779,1557,1558,What is the best way to become fluent in spoken English?,What are the best investment options for beginners?,0
+780,1559,1560,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+781,1561,1562,What is the capital of France?,What is the population of Germany?,0
+782,1563,1564,What is the best way to become fluent in spoken English?,How do I improve my English speaking skills?,1
+783,1565,1566,How can I practice speaking English more effectively?,How do I master Python in a short time?,0
+784,1567,1568,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+785,1569,1570,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+786,1571,1572,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+787,1573,1574,What is the difference between AI and machine learning?,How do I prepare for data analyst interviews?,0
+788,1575,1576,How do I master Python in a short time?,What is the fastest way to learn Python?,1
+789,1577,1578,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+790,1579,1580,Which is the best laptop for data science in 2025?,What are the top laptops recommended for data science work?,1
+791,1581,1582,What are the best investment options for beginners?,How do I file income tax returns online?,0
+792,1583,1584,How do I improve my English speaking skills?,How can I practice speaking English more effectively?,1
+793,1585,1586,What is the capital of France?,What is the population of Germany?,0
+794,1587,1588,What are the top laptops recommended for data science work?,What laptop should I buy for machine learning and data science?,1
+795,1589,1590,What are the best ways to learn Python fast?,What is the best way to crack a data analyst interview?,0
+796,1591,1592,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+797,1593,1594,What is the best way to crack a data analyst interview?,What is the difference between AI and machine learning?,0
+798,1595,1596,What is the best way to crack a data analyst interview?,How should I study for an entry-level data analyst role?,1
+799,1597,1598,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+800,1599,1600,Which is the best laptop for data science in 2025?,What laptop should I buy for machine learning and data science?,1
+801,1601,1602,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+802,1603,1604,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+803,1605,1606,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+804,1607,1608,How do I start investing as a complete beginner?,What are the best investment options for beginners?,1
+805,1609,1610,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+806,1611,1612,How can I lose weight naturally without supplements?,What are natural ways to reduce body weight safely?,1
+807,1613,1614,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+808,1615,1616,What is the best way to become fluent in spoken English?,How can I practice speaking English more effectively?,1
+809,1617,1618,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+810,1619,1620,What is the best way to crack a data analyst interview?,How should I study for an entry-level data analyst role?,1
+811,1621,1622,What makes SQL essential for data engineers?,What are the best investment options for beginners?,0
+812,1623,1624,What is the best way to become fluent in spoken English?,How can I practice speaking English more effectively?,1
+813,1625,1626,What are the best investment options for beginners?,What are natural ways to reduce body weight safely?,0
+814,1627,1628,What is the best way to become fluent in spoken English?,How can I practice speaking English more effectively?,1
+815,1629,1630,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+816,1631,1632,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+817,1633,1634,What are the best ways to learn Python fast?,Can someone explain AI vs ML in simple terms?,0
+818,1635,1636,What makes SQL essential for data engineers?,How critical is SQL knowledge in data engineering?,1
+819,1637,1638,What laptop should I buy for machine learning and data science?,How can I practice speaking English more effectively?,0
+820,1639,1640,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+821,1641,1642,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+822,1643,1644,What is the best way to become fluent in spoken English?,How do I improve my English speaking skills?,1
+823,1645,1646,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+824,1647,1648,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+825,1649,1650,How do I improve my English speaking skills?,What are natural ways to reduce body weight safely?,0
+826,1651,1652,Which is the best laptop for data science in 2025?,What are the top laptops recommended for data science work?,1
+827,1653,1654,Can someone explain AI vs ML in simple terms?,What are the top laptops recommended for data science work?,0
+828,1655,1656,What are the best ways to learn Python fast?,What is the fastest way to learn Python?,1
+829,1657,1658,How do I improve my English speaking skills?,How can I learn Python programming quickly?,0
+830,1659,1660,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+831,1661,1662,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+832,1663,1664,How do I start investing as a complete beginner?,What are the best investment options for beginners?,1
+833,1665,1666,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+834,1667,1668,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+835,1669,1670,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+836,1671,1672,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+837,1673,1674,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+838,1675,1676,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+839,1677,1678,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+840,1679,1680,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+841,1681,1682,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+842,1683,1684,How can I learn Python programming quickly?,What are the best ways to learn Python fast?,1
+843,1685,1686,Which is the best laptop for data science in 2025?,Can someone explain AI vs ML in simple terms?,0
+844,1687,1688,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+845,1689,1690,How does artificial intelligence differ from machine learning?,What are natural ways to reduce body weight safely?,0
+846,1691,1692,What makes SQL essential for data engineers?,Why is SQL important for data engineering?,1
+847,1693,1694,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+848,1695,1696,How do I improve my English speaking skills?,How can I practice speaking English more effectively?,1
+849,1697,1698,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+850,1699,1700,How do I improve my English speaking skills?,How can I practice speaking English more effectively?,1
+851,1701,1702,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+852,1703,1704,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+853,1705,1706,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+854,1707,1708,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+855,1709,1710,How do I start investing as a complete beginner?,What are natural ways to reduce body weight safely?,0
+856,1711,1712,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+857,1713,1714,How does artificial intelligence differ from machine learning?,How should I study for an entry-level data analyst role?,0
+858,1715,1716,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+859,1717,1718,Which is the best laptop for data science in 2025?,How does artificial intelligence differ from machine learning?,0
+860,1719,1720,Which is the best laptop for data science in 2025?,What laptop should I buy for machine learning and data science?,1
+861,1721,1722,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+862,1723,1724,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+863,1725,1726,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+864,1727,1728,What is the best way to become fluent in spoken English?,How do I improve my English speaking skills?,1
+865,1729,1730,What is the capital of France?,What is the population of Germany?,0
+866,1731,1732,How should I study for an entry-level data analyst role?,How do I prepare for data analyst interviews?,1
+867,1733,1734,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+868,1735,1736,What is the best way to crack a data analyst interview?,How should I study for an entry-level data analyst role?,1
+869,1737,1738,How does artificial intelligence differ from machine learning?,What is the fastest way to learn Python?,0
+870,1739,1740,What makes SQL essential for data engineers?,How critical is SQL knowledge in data engineering?,1
+871,1741,1742,What are the best investment options for beginners?,How do I file income tax returns online?,0
+872,1743,1744,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+873,1745,1746,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+874,1747,1748,What is the fastest way to learn Python?,What are the best ways to learn Python fast?,1
+875,1749,1750,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+876,1751,1752,How can I lose weight naturally without supplements?,What are natural ways to reduce body weight safely?,1
+877,1753,1754,How do I start investing as a complete beginner?,How can I lose weight naturally without supplements?,0
+878,1755,1756,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+879,1757,1758,What are the best ways to learn Python fast?,How can I practice speaking English more effectively?,0
+880,1759,1760,What makes SQL essential for data engineers?,Why is SQL important for data engineering?,1
+881,1761,1762,Why is SQL important for data engineering?,What is the best way to crack a data analyst interview?,0
+882,1763,1764,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+883,1765,1766,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+884,1767,1768,Why is SQL important for data engineering?,What makes SQL essential for data engineers?,1
+885,1769,1770,How can I practice speaking English more effectively?,Which is the best laptop for data science in 2025?,0
+886,1771,1772,Why is SQL important for data engineering?,How critical is SQL knowledge in data engineering?,1
+887,1773,1774,How do I lose weight fast using natural methods?,What are the best investment options for beginners?,0
+888,1775,1776,Can someone explain AI vs ML in simple terms?,How does artificial intelligence differ from machine learning?,1
+889,1777,1778,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+890,1779,1780,Which is the best laptop for data science in 2025?,What laptop should I buy for machine learning and data science?,1
+891,1781,1782,How do I lose weight fast using natural methods?,How do I improve my English speaking skills?,0
+892,1783,1784,How do I prepare for data analyst interviews?,How should I study for an entry-level data analyst role?,1
+893,1785,1786,How critical is SQL knowledge in data engineering?,What is the best way to become fluent in spoken English?,0
+894,1787,1788,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+895,1789,1790,How do I improve my English speaking skills?,How critical is SQL knowledge in data engineering?,0
+896,1791,1792,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+897,1793,1794,How does artificial intelligence differ from machine learning?,What makes SQL essential for data engineers?,0
+898,1795,1796,How can I learn Python programming quickly?,How do I master Python in a short time?,1
+899,1797,1798,What is the difference between AI and machine learning?,How can I practice speaking English more effectively?,0
+900,1799,1800,How do I improve my English speaking skills?,What is the best way to become fluent in spoken English?,1
+901,1801,1802,Where should a beginner start investing money?,What is the best way to crack a data analyst interview?,0
+902,1803,1804,Can someone explain AI vs ML in simple terms?,What is the difference between AI and machine learning?,1
+903,1805,1806,Where should a beginner start investing money?,How can I practice speaking English more effectively?,0
+904,1807,1808,How can I learn Python programming quickly?,What are the best ways to learn Python fast?,1
+905,1809,1810,What are the best investment options for beginners?,What is the fastest way to learn Python?,0
+906,1811,1812,Where should a beginner start investing money?,What are the best investment options for beginners?,1
+907,1813,1814,How can I practice speaking English more effectively?,Which is the best laptop for data science in 2025?,0
+908,1815,1816,How can I lose weight naturally without supplements?,What are natural ways to reduce body weight safely?,1
+909,1817,1818,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+910,1819,1820,How can I lose weight naturally without supplements?,What are natural ways to reduce body weight safely?,1
+911,1821,1822,What is the best way to crack a data analyst interview?,How do I master Python in a short time?,0
+912,1823,1824,What makes SQL essential for data engineers?,Why is SQL important for data engineering?,1
+913,1825,1826,What are the best ways to learn Python fast?,Which is the best laptop for data science in 2025?,0
+914,1827,1828,How should I study for an entry-level data analyst role?,How do I prepare for data analyst interviews?,1
+915,1829,1830,What are the best investment options for beginners?,How do I master Python in a short time?,0
+916,1831,1832,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+917,1833,1834,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+918,1835,1836,How do I improve my English speaking skills?,How can I practice speaking English more effectively?,1
+919,1837,1838,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+920,1839,1840,How can I lose weight naturally without supplements?,What are natural ways to reduce body weight safely?,1
+921,1841,1842,How should I study for an entry-level data analyst role?,What is the difference between AI and machine learning?,0
+922,1843,1844,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+923,1845,1846,What is the best way to crack a data analyst interview?,How critical is SQL knowledge in data engineering?,0
+924,1847,1848,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+925,1849,1850,What are the best investment options for beginners?,How do I improve my English speaking skills?,0
+926,1851,1852,Which is the best laptop for data science in 2025?,What are the top laptops recommended for data science work?,1
+927,1853,1854,What is the best way to become fluent in spoken English?,What is the best way to crack a data analyst interview?,0
+928,1855,1856,How do I prepare for data analyst interviews?,What is the best way to crack a data analyst interview?,1
+929,1857,1858,How critical is SQL knowledge in data engineering?,How do I lose weight fast using natural methods?,0
+930,1859,1860,How do I lose weight fast using natural methods?,How can I lose weight naturally without supplements?,1
+931,1861,1862,How do I lose weight fast using natural methods?,What are the top laptops recommended for data science work?,0
+932,1863,1864,How critical is SQL knowledge in data engineering?,What makes SQL essential for data engineers?,1
+933,1865,1866,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+934,1867,1868,What makes SQL essential for data engineers?,How critical is SQL knowledge in data engineering?,1
+935,1869,1870,What are the best investment options for beginners?,How do I file income tax returns online?,0
+936,1871,1872,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+937,1873,1874,How does artificial intelligence differ from machine learning?,What are the top laptops recommended for data science work?,0
+938,1875,1876,What is the best way to become fluent in spoken English?,How do I improve my English speaking skills?,1
+939,1877,1878,What are the top laptops recommended for data science work?,How can I learn Python programming quickly?,0
+940,1879,1880,How do I master Python in a short time?,How can I learn Python programming quickly?,1
+941,1881,1882,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+942,1883,1884,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+943,1885,1886,How can I practice speaking English more effectively?,What makes SQL essential for data engineers?,0
+944,1887,1888,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+945,1889,1890,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+946,1891,1892,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+947,1893,1894,What is the best way to crack a data analyst interview?,What are natural ways to reduce body weight safely?,0
+948,1895,1896,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+949,1897,1898,Why is SQL important for data engineering?,How can I learn Python programming quickly?,0
+950,1899,1900,How do I improve my English speaking skills?,What is the best way to become fluent in spoken English?,1
+951,1901,1902,What is the fastest way to learn Python?,How do I prepare for data analyst interviews?,0
+952,1903,1904,What is the fastest way to learn Python?,How do I master Python in a short time?,1
+953,1905,1906,What are the best investment options for beginners?,How do I file income tax returns online?,0
+954,1907,1908,Can someone explain AI vs ML in simple terms?,How does artificial intelligence differ from machine learning?,1
+955,1909,1910,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+956,1911,1912,How do I lose weight fast using natural methods?,How can I lose weight naturally without supplements?,1
+957,1913,1914,What are the best ways to learn Python fast?,What is the best way to crack a data analyst interview?,0
+958,1915,1916,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+959,1917,1918,What is the capital of France?,What is the population of Germany?,0
+960,1919,1920,What is the difference between AI and machine learning?,How does artificial intelligence differ from machine learning?,1
+961,1921,1922,How do I prepare for data analyst interviews?,Where should a beginner start investing money?,0
+962,1923,1924,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+963,1925,1926,What is the capital of France?,What is the population of Germany?,0
+964,1927,1928,How can I learn Python programming quickly?,What are the best ways to learn Python fast?,1
+965,1929,1930,What are the best investment options for beginners?,How do I file income tax returns online?,0
+966,1931,1932,How does artificial intelligence differ from machine learning?,What is the difference between AI and machine learning?,1
+967,1933,1934,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+968,1935,1936,How do I improve my English speaking skills?,What is the best way to become fluent in spoken English?,1
+969,1937,1938,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+970,1939,1940,How can I lose weight naturally without supplements?,What are natural ways to reduce body weight safely?,1
+971,1941,1942,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+972,1943,1944,How do I prepare for data analyst interviews?,How should I study for an entry-level data analyst role?,1
+973,1945,1946,What laptop should I buy for machine learning and data science?,What makes SQL essential for data engineers?,0
+974,1947,1948,What is the difference between AI and machine learning?,How does artificial intelligence differ from machine learning?,1
+975,1949,1950,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+976,1951,1952,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+977,1953,1954,What makes SQL essential for data engineers?,How do I start investing as a complete beginner?,0
+978,1955,1956,What are the best investment options for beginners?,How do I start investing as a complete beginner?,1
+979,1957,1958,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+980,1959,1960,What is the fastest way to learn Python?,How do I master Python in a short time?,1
+981,1961,1962,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+982,1963,1964,What is the difference between AI and machine learning?,How does artificial intelligence differ from machine learning?,1
+983,1965,1966,How can I lose weight naturally without supplements?,What is the fastest way to learn Python?,0
+984,1967,1968,What is the best way to become fluent in spoken English?,How do I improve my English speaking skills?,1
+985,1969,1970,What is the best way to crack a data analyst interview?,What is the difference between AI and machine learning?,0
+986,1971,1972,What is the fastest way to learn Python?,How do I master Python in a short time?,1
+987,1973,1974,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+988,1975,1976,How do I start investing as a complete beginner?,What are the best investment options for beginners?,1
+989,1977,1978,What is the best way to crack a data analyst interview?,What is the difference between AI and machine learning?,0
+990,1979,1980,What are the best ways to learn Python fast?,How do I master Python in a short time?,1
+991,1981,1982,What makes SQL essential for data engineers?,What is the best way to crack a data analyst interview?,0
+992,1983,1984,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+993,1985,1986,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+994,1987,1988,Why is SQL important for data engineering?,How critical is SQL knowledge in data engineering?,1
+995,1989,1990,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+996,1991,1992,Which is the best laptop for data science in 2025?,What are the top laptops recommended for data science work?,1
+997,1993,1994,What are the best investment options for beginners?,How do I file income tax returns online?,0
+998,1995,1996,How does artificial intelligence differ from machine learning?,What is the difference between AI and machine learning?,1
+999,1997,1998,What makes SQL essential for data engineers?,Where should a beginner start investing money?,0
+1000,1999,2000,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+1001,2001,2002,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+1002,2003,2004,What is the fastest way to learn Python?,What are the best ways to learn Python fast?,1
+1003,2005,2006,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+1004,2007,2008,How does artificial intelligence differ from machine learning?,What is the difference between AI and machine learning?,1
+1005,2009,2010,How can I lose weight naturally without supplements?,How do I improve my English speaking skills?,0
+1006,2011,2012,What is the best way to become fluent in spoken English?,How do I improve my English speaking skills?,1
+1007,2013,2014,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+1008,2015,2016,How do I prepare for data analyst interviews?,How should I study for an entry-level data analyst role?,1
+1009,2017,2018,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+1010,2019,2020,How do I prepare for data analyst interviews?,What is the best way to crack a data analyst interview?,1
+1011,2021,2022,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+1012,2023,2024,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+1013,2025,2026,What makes SQL essential for data engineers?,What is the difference between AI and machine learning?,0
+1014,2027,2028,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+1015,2029,2030,What are the best investment options for beginners?,How do I file income tax returns online?,0
+1016,2031,2032,What is the fastest way to learn Python?,How do I master Python in a short time?,1
+1017,2033,2034,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+1018,2035,2036,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+1019,2037,2038,How do I prepare for data analyst interviews?,What are the best investment options for beginners?,0
+1020,2039,2040,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+1021,2041,2042,What is the fastest way to learn Python?,How do I lose weight fast using natural methods?,0
+1022,2043,2044,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+1023,2045,2046,What are the best investment options for beginners?,How do I master Python in a short time?,0
+1024,2047,2048,How do I improve my English speaking skills?,What is the best way to become fluent in spoken English?,1
+1025,2049,2050,What is the capital of France?,What is the population of Germany?,0
+1026,2051,2052,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+1027,2053,2054,Can someone explain AI vs ML in simple terms?,What makes SQL essential for data engineers?,0
+1028,2055,2056,Can someone explain AI vs ML in simple terms?,How does artificial intelligence differ from machine learning?,1
+1029,2057,2058,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+1030,2059,2060,How do I master Python in a short time?,What are the best ways to learn Python fast?,1
+1031,2061,2062,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+1032,2063,2064,What are the best ways to learn Python fast?,How do I master Python in a short time?,1
+1033,2065,2066,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+1034,2067,2068,Why is SQL important for data engineering?,How critical is SQL knowledge in data engineering?,1
+1035,2069,2070,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+1036,2071,2072,How do I lose weight fast using natural methods?,How can I lose weight naturally without supplements?,1
+1037,2073,2074,What makes SQL essential for data engineers?,What are natural ways to reduce body weight safely?,0
+1038,2075,2076,How do I prepare for data analyst interviews?,How should I study for an entry-level data analyst role?,1
+1039,2077,2078,What is the difference between AI and machine learning?,How do I lose weight fast using natural methods?,0
+1040,2079,2080,Can someone explain AI vs ML in simple terms?,What is the difference between AI and machine learning?,1
+1041,2081,2082,What makes SQL essential for data engineers?,How can I practice speaking English more effectively?,0
+1042,2083,2084,How can I lose weight naturally without supplements?,What are natural ways to reduce body weight safely?,1
+1043,2085,2086,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+1044,2087,2088,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+1045,2089,2090,What are the best investment options for beginners?,How do I file income tax returns online?,0
+1046,2091,2092,How do I master Python in a short time?,What are the best ways to learn Python fast?,1
+1047,2093,2094,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+1048,2095,2096,Can someone explain AI vs ML in simple terms?,What is the difference between AI and machine learning?,1
+1049,2097,2098,What is the difference between AI and machine learning?,What is the fastest way to learn Python?,0
+1050,2099,2100,How do I prepare for data analyst interviews?,What is the best way to crack a data analyst interview?,1
+1051,2101,2102,Can someone explain AI vs ML in simple terms?,Where should a beginner start investing money?,0
+1052,2103,2104,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+1053,2105,2106,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+1054,2107,2108,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+1055,2109,2110,How should I study for an entry-level data analyst role?,Can someone explain AI vs ML in simple terms?,0
+1056,2111,2112,What is the difference between AI and machine learning?,Can someone explain AI vs ML in simple terms?,1
+1057,2113,2114,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+1058,2115,2116,How do I prepare for data analyst interviews?,How should I study for an entry-level data analyst role?,1
+1059,2117,2118,How can I practice speaking English more effectively?,What are the best investment options for beginners?,0
+1060,2119,2120,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+1061,2121,2122,How critical is SQL knowledge in data engineering?,What is the difference between AI and machine learning?,0
+1062,2123,2124,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+1063,2125,2126,What makes SQL essential for data engineers?,How do I prepare for data analyst interviews?,0
+1064,2127,2128,What are the top laptops recommended for data science work?,What laptop should I buy for machine learning and data science?,1
+1065,2129,2130,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+1066,2131,2132,Why is SQL important for data engineering?,How critical is SQL knowledge in data engineering?,1
+1067,2133,2134,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+1068,2135,2136,How can I learn Python programming quickly?,What is the fastest way to learn Python?,1
+1069,2137,2138,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+1070,2139,2140,What is the best way to crack a data analyst interview?,How should I study for an entry-level data analyst role?,1
+1071,2141,2142,How does artificial intelligence differ from machine learning?,How can I lose weight naturally without supplements?,0
+1072,2143,2144,How do I start investing as a complete beginner?,What are the best investment options for beginners?,1
+1073,2145,2146,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+1074,2147,2148,How do I master Python in a short time?,How can I learn Python programming quickly?,1
+1075,2149,2150,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+1076,2151,2152,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+1077,2153,2154,How do I prepare for data analyst interviews?,Can someone explain AI vs ML in simple terms?,0
+1078,2155,2156,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+1079,2157,2158,How do I improve my English speaking skills?,Can someone explain AI vs ML in simple terms?,0
+1080,2159,2160,How do I improve my English speaking skills?,How can I practice speaking English more effectively?,1
+1081,2161,2162,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+1082,2163,2164,What makes SQL essential for data engineers?,How critical is SQL knowledge in data engineering?,1
+1083,2165,2166,How can I lose weight naturally without supplements?,Which is the best laptop for data science in 2025?,0
+1084,2167,2168,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+1085,2169,2170,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+1086,2171,2172,What are the best ways to learn Python fast?,How can I learn Python programming quickly?,1
+1087,2173,2174,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+1088,2175,2176,What are the best investment options for beginners?,How do I start investing as a complete beginner?,1
+1089,2177,2178,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+1090,2179,2180,How can I lose weight naturally without supplements?,What are natural ways to reduce body weight safely?,1
+1091,2181,2182,What are natural ways to reduce body weight safely?,What is the best way to become fluent in spoken English?,0
+1092,2183,2184,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+1093,2185,2186,What is the capital of France?,What is the population of Germany?,0
+1094,2187,2188,How do I improve my English speaking skills?,What is the best way to become fluent in spoken English?,1
+1095,2189,2190,How does artificial intelligence differ from machine learning?,Which is the best laptop for data science in 2025?,0
+1096,2191,2192,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+1097,2193,2194,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+1098,2195,2196,What is the fastest way to learn Python?,How do I master Python in a short time?,1
+1099,2197,2198,What laptop should I buy for machine learning and data science?,Can someone explain AI vs ML in simple terms?,0
+1100,2199,2200,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+1101,2201,2202,How can I practice speaking English more effectively?,Where should a beginner start investing money?,0
+1102,2203,2204,How do I start investing as a complete beginner?,What are the best investment options for beginners?,1
+1103,2205,2206,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+1104,2207,2208,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+1105,2209,2210,What is the best way to crack a data analyst interview?,What is the fastest way to learn Python?,0
+1106,2211,2212,How do I prepare for data analyst interviews?,How should I study for an entry-level data analyst role?,1
+1107,2213,2214,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+1108,2215,2216,What are the top laptops recommended for data science work?,What laptop should I buy for machine learning and data science?,1
+1109,2217,2218,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+1110,2219,2220,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+1111,2221,2222,What is the capital of France?,What is the population of Germany?,0
+1112,2223,2224,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+1113,2225,2226,What are the best investment options for beginners?,How can I practice speaking English more effectively?,0
+1114,2227,2228,How do I improve my English speaking skills?,What is the best way to become fluent in spoken English?,1
+1115,2229,2230,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+1116,2231,2232,Which is the best laptop for data science in 2025?,What are the top laptops recommended for data science work?,1
+1117,2233,2234,How does artificial intelligence differ from machine learning?,What makes SQL essential for data engineers?,0
+1118,2235,2236,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+1119,2237,2238,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+1120,2239,2240,How do I improve my English speaking skills?,What is the best way to become fluent in spoken English?,1
+1121,2241,2242,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+1122,2243,2244,Why is SQL important for data engineering?,What makes SQL essential for data engineers?,1
+1123,2245,2246,How does artificial intelligence differ from machine learning?,How do I master Python in a short time?,0
+1124,2247,2248,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+1125,2249,2250,Which is the best laptop for data science in 2025?,How do I improve my English speaking skills?,0
+1126,2251,2252,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+1127,2253,2254,Can someone explain AI vs ML in simple terms?,What is the best way to crack a data analyst interview?,0
+1128,2255,2256,Which is the best laptop for data science in 2025?,What laptop should I buy for machine learning and data science?,1
+1129,2257,2258,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+1130,2259,2260,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+1131,2261,2262,What is the best way to crack a data analyst interview?,What are the best ways to learn Python fast?,0
+1132,2263,2264,How should I study for an entry-level data analyst role?,How do I prepare for data analyst interviews?,1
+1133,2265,2266,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+1134,2267,2268,What is the fastest way to learn Python?,How can I learn Python programming quickly?,1
+1135,2269,2270,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+1136,2271,2272,What makes SQL essential for data engineers?,How critical is SQL knowledge in data engineering?,1
+1137,2273,2274,How do I improve my English speaking skills?,Can someone explain AI vs ML in simple terms?,0
+1138,2275,2276,What is the fastest way to learn Python?,What are the best ways to learn Python fast?,1
+1139,2277,2278,What are the best investment options for beginners?,How do I file income tax returns online?,0
+1140,2279,2280,What is the best way to crack a data analyst interview?,How should I study for an entry-level data analyst role?,1
+1141,2281,2282,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+1142,2283,2284,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+1143,2285,2286,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+1144,2287,2288,Why is SQL important for data engineering?,How critical is SQL knowledge in data engineering?,1
+1145,2289,2290,What are natural ways to reduce body weight safely?,Can someone explain AI vs ML in simple terms?,0
+1146,2291,2292,How can I learn Python programming quickly?,What is the fastest way to learn Python?,1
+1147,2293,2294,How do I prepare for data analyst interviews?,How can I lose weight naturally without supplements?,0
+1148,2295,2296,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+1149,2297,2298,What are natural ways to reduce body weight safely?,What makes SQL essential for data engineers?,0
+1150,2299,2300,Where should a beginner start investing money?,What are the best investment options for beginners?,1
+1151,2301,2302,What is the capital of France?,What is the population of Germany?,0
+1152,2303,2304,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+1153,2305,2306,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+1154,2307,2308,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+1155,2309,2310,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+1156,2311,2312,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+1157,2313,2314,How do I lose weight fast using natural methods?,Can someone explain AI vs ML in simple terms?,0
+1158,2315,2316,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+1159,2317,2318,How critical is SQL knowledge in data engineering?,What are the best ways to learn Python fast?,0
+1160,2319,2320,Can someone explain AI vs ML in simple terms?,What is the difference between AI and machine learning?,1
+1161,2321,2322,Where should a beginner start investing money?,What is the best way to crack a data analyst interview?,0
+1162,2323,2324,What is the best way to become fluent in spoken English?,How do I improve my English speaking skills?,1
+1163,2325,2326,How critical is SQL knowledge in data engineering?,How should I study for an entry-level data analyst role?,0
+1164,2327,2328,How critical is SQL knowledge in data engineering?,What makes SQL essential for data engineers?,1
+1165,2329,2330,How does artificial intelligence differ from machine learning?,How can I lose weight naturally without supplements?,0
+1166,2331,2332,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+1167,2333,2334,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+1168,2335,2336,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+1169,2337,2338,Why is SQL important for data engineering?,How should I study for an entry-level data analyst role?,0
+1170,2339,2340,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+1171,2341,2342,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+1172,2343,2344,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+1173,2345,2346,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+1174,2347,2348,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+1175,2349,2350,What is the best way to become fluent in spoken English?,What are natural ways to reduce body weight safely?,0
+1176,2351,2352,What is the fastest way to learn Python?,How can I learn Python programming quickly?,1
+1177,2353,2354,Can someone explain AI vs ML in simple terms?,What makes SQL essential for data engineers?,0
+1178,2355,2356,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+1179,2357,2358,How do I start investing as a complete beginner?,How do I prepare for data analyst interviews?,0
+1180,2359,2360,Can someone explain AI vs ML in simple terms?,What is the difference between AI and machine learning?,1
+1181,2361,2362,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+1182,2363,2364,Why is SQL important for data engineering?,How critical is SQL knowledge in data engineering?,1
+1183,2365,2366,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+1184,2367,2368,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+1185,2369,2370,What is the best way to become fluent in spoken English?,What makes SQL essential for data engineers?,0
+1186,2371,2372,How can I learn Python programming quickly?,How do I master Python in a short time?,1
+1187,2373,2374,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+1188,2375,2376,How do I master Python in a short time?,What are the best ways to learn Python fast?,1
+1189,2377,2378,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+1190,2379,2380,Why is SQL important for data engineering?,What makes SQL essential for data engineers?,1
+1191,2381,2382,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+1192,2383,2384,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+1193,2385,2386,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+1194,2387,2388,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+1195,2389,2390,Can someone explain AI vs ML in simple terms?,Why is SQL important for data engineering?,0
+1196,2391,2392,How does artificial intelligence differ from machine learning?,Can someone explain AI vs ML in simple terms?,1
+1197,2393,2394,What is the best way to crack a data analyst interview?,How do I improve my English speaking skills?,0
+1198,2395,2396,Why is SQL important for data engineering?,How critical is SQL knowledge in data engineering?,1
+1199,2397,2398,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+1200,2399,2400,How do I prepare for data analyst interviews?,What is the best way to crack a data analyst interview?,1
+1201,2401,2402,How do I master Python in a short time?,How critical is SQL knowledge in data engineering?,0
+1202,2403,2404,How can I learn Python programming quickly?,How do I master Python in a short time?,1
+1203,2405,2406,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+1204,2407,2408,How can I learn Python programming quickly?,What is the fastest way to learn Python?,1
+1205,2409,2410,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+1206,2411,2412,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+1207,2413,2414,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+1208,2415,2416,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+1209,2417,2418,How do I lose weight fast using natural methods?,How do I start investing as a complete beginner?,0
+1210,2419,2420,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+1211,2421,2422,Which is the best laptop for data science in 2025?,How do I prepare for data analyst interviews?,0
+1212,2423,2424,What are the best investment options for beginners?,How do I start investing as a complete beginner?,1
+1213,2425,2426,How critical is SQL knowledge in data engineering?,What is the best way to crack a data analyst interview?,0
+1214,2427,2428,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+1215,2429,2430,What makes SQL essential for data engineers?,How does artificial intelligence differ from machine learning?,0
+1216,2431,2432,Why is SQL important for data engineering?,How critical is SQL knowledge in data engineering?,1
+1217,2433,2434,What are the top laptops recommended for data science work?,How can I practice speaking English more effectively?,0
+1218,2435,2436,What are the best investment options for beginners?,How do I start investing as a complete beginner?,1
+1219,2437,2438,What are the top laptops recommended for data science work?,What is the difference between AI and machine learning?,0
+1220,2439,2440,How do I lose weight fast using natural methods?,How can I lose weight naturally without supplements?,1
+1221,2441,2442,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+1222,2443,2444,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+1223,2445,2446,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+1224,2447,2448,How do I master Python in a short time?,What is the fastest way to learn Python?,1
+1225,2449,2450,Can someone explain AI vs ML in simple terms?,Why is SQL important for data engineering?,0
+1226,2451,2452,Which is the best laptop for data science in 2025?,What are the top laptops recommended for data science work?,1
+1227,2453,2454,What is the best way to crack a data analyst interview?,Where should a beginner start investing money?,0
+1228,2455,2456,How do I lose weight fast using natural methods?,How can I lose weight naturally without supplements?,1
+1229,2457,2458,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+1230,2459,2460,How do I prepare for data analyst interviews?,What is the best way to crack a data analyst interview?,1
+1231,2461,2462,What are the best investment options for beginners?,How do I file income tax returns online?,0
+1232,2463,2464,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+1233,2465,2466,How do I prepare for data analyst interviews?,How can I learn Python programming quickly?,0
+1234,2467,2468,How do I prepare for data analyst interviews?,What is the best way to crack a data analyst interview?,1
+1235,2469,2470,How do I start investing as a complete beginner?,How can I practice speaking English more effectively?,0
+1236,2471,2472,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+1237,2473,2474,What is the fastest way to learn Python?,What is the best way to become fluent in spoken English?,0
+1238,2475,2476,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+1239,2477,2478,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+1240,2479,2480,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+1241,2481,2482,What is the capital of France?,What is the population of Germany?,0
+1242,2483,2484,How critical is SQL knowledge in data engineering?,What makes SQL essential for data engineers?,1
+1243,2485,2486,What are the top laptops recommended for data science work?,How critical is SQL knowledge in data engineering?,0
+1244,2487,2488,What makes SQL essential for data engineers?,How critical is SQL knowledge in data engineering?,1
+1245,2489,2490,How can I practice speaking English more effectively?,What are the top laptops recommended for data science work?,0
+1246,2491,2492,How can I learn Python programming quickly?,How do I master Python in a short time?,1
+1247,2493,2494,Where should a beginner start investing money?,How do I improve my English speaking skills?,0
+1248,2495,2496,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+1249,2497,2498,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+1250,2499,2500,What is the fastest way to learn Python?,How do I master Python in a short time?,1
+1251,2501,2502,How do I improve my English speaking skills?,What are the best investment options for beginners?,0
+1252,2503,2504,Where should a beginner start investing money?,How do I start investing as a complete beginner?,1
+1253,2505,2506,What are the best investment options for beginners?,How do I file income tax returns online?,0
+1254,2507,2508,Where should a beginner start investing money?,What are the best investment options for beginners?,1
+1255,2509,2510,What are the best ways to learn Python fast?,Where should a beginner start investing money?,0
+1256,2511,2512,How can I learn Python programming quickly?,What are the best ways to learn Python fast?,1
+1257,2513,2514,How do I lose weight fast using natural methods?,What are the best investment options for beginners?,0
+1258,2515,2516,Where should a beginner start investing money?,How do I start investing as a complete beginner?,1
+1259,2517,2518,What makes SQL essential for data engineers?,What is the best way to become fluent in spoken English?,0
+1260,2519,2520,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+1261,2521,2522,What are the top laptops recommended for data science work?,What is the fastest way to learn Python?,0
+1262,2523,2524,How do I master Python in a short time?,What is the fastest way to learn Python?,1
+1263,2525,2526,How do I lose weight fast using natural methods?,Where should a beginner start investing money?,0
+1264,2527,2528,Which is the best laptop for data science in 2025?,What are the top laptops recommended for data science work?,1
+1265,2529,2530,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+1266,2531,2532,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+1267,2533,2534,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+1268,2535,2536,What makes SQL essential for data engineers?,Why is SQL important for data engineering?,1
+1269,2537,2538,What laptop should I buy for machine learning and data science?,How do I improve my English speaking skills?,0
+1270,2539,2540,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+1271,2541,2542,How do I prepare for data analyst interviews?,How critical is SQL knowledge in data engineering?,0
+1272,2543,2544,What are the best ways to learn Python fast?,How do I master Python in a short time?,1
+1273,2545,2546,What is the capital of France?,What is the population of Germany?,0
+1274,2547,2548,How should I study for an entry-level data analyst role?,How do I prepare for data analyst interviews?,1
+1275,2549,2550,What is the best way to crack a data analyst interview?,How do I master Python in a short time?,0
+1276,2551,2552,What is the best way to become fluent in spoken English?,How do I improve my English speaking skills?,1
+1277,2553,2554,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+1278,2555,2556,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+1279,2557,2558,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+1280,2559,2560,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+1281,2561,2562,Why is SQL important for data engineering?,What are the top laptops recommended for data science work?,0
+1282,2563,2564,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+1283,2565,2566,How should I study for an entry-level data analyst role?,What is the difference between AI and machine learning?,0
+1284,2567,2568,Can someone explain AI vs ML in simple terms?,What is the difference between AI and machine learning?,1
+1285,2569,2570,How do I start investing as a complete beginner?,How do I lose weight fast using natural methods?,0
+1286,2571,2572,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+1287,2573,2574,How do I improve my English speaking skills?,How do I start investing as a complete beginner?,0
+1288,2575,2576,Which is the best laptop for data science in 2025?,What laptop should I buy for machine learning and data science?,1
+1289,2577,2578,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+1290,2579,2580,What makes SQL essential for data engineers?,Why is SQL important for data engineering?,1
+1291,2581,2582,How can I lose weight naturally without supplements?,What are the top laptops recommended for data science work?,0
+1292,2583,2584,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+1293,2585,2586,What are the best investment options for beginners?,How do I file income tax returns online?,0
+1294,2587,2588,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+1295,2589,2590,How can I practice speaking English more effectively?,What are the top laptops recommended for data science work?,0
+1296,2591,2592,How do I lose weight fast using natural methods?,How can I lose weight naturally without supplements?,1
+1297,2593,2594,How can I practice speaking English more effectively?,What makes SQL essential for data engineers?,0
+1298,2595,2596,How can I learn Python programming quickly?,How do I master Python in a short time?,1
+1299,2597,2598,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+1300,2599,2600,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+1301,2601,2602,How critical is SQL knowledge in data engineering?,How do I improve my English speaking skills?,0
+1302,2603,2604,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+1303,2605,2606,Which is the best laptop for data science in 2025?,How do I start investing as a complete beginner?,0
+1304,2607,2608,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+1305,2609,2610,What is the capital of France?,What is the population of Germany?,0
+1306,2611,2612,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+1307,2613,2614,What are natural ways to reduce body weight safely?,What are the best ways to learn Python fast?,0
+1308,2615,2616,How do I prepare for data analyst interviews?,How should I study for an entry-level data analyst role?,1
+1309,2617,2618,How do I master Python in a short time?,What is the best way to become fluent in spoken English?,0
+1310,2619,2620,What is the difference between AI and machine learning?,How does artificial intelligence differ from machine learning?,1
+1311,2621,2622,How do I prepare for data analyst interviews?,How do I lose weight fast using natural methods?,0
+1312,2623,2624,What is the best way to crack a data analyst interview?,How should I study for an entry-level data analyst role?,1
+1313,2625,2626,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+1314,2627,2628,How critical is SQL knowledge in data engineering?,What makes SQL essential for data engineers?,1
+1315,2629,2630,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+1316,2631,2632,How critical is SQL knowledge in data engineering?,What makes SQL essential for data engineers?,1
+1317,2633,2634,How do I master Python in a short time?,Where should a beginner start investing money?,0
+1318,2635,2636,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+1319,2637,2638,What is the difference between AI and machine learning?,What makes SQL essential for data engineers?,0
+1320,2639,2640,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+1321,2641,2642,What is the capital of France?,What is the population of Germany?,0
+1322,2643,2644,Can someone explain AI vs ML in simple terms?,How does artificial intelligence differ from machine learning?,1
+1323,2645,2646,How can I lose weight naturally?,What are the best high-protein vegetarian recipes?,0
+1324,2647,2648,What makes SQL essential for data engineers?,Why is SQL important for data engineering?,1
+1325,2649,2650,How should I study for an entry-level data analyst role?,How can I practice speaking English more effectively?,0
+1326,2651,2652,How can I learn Python programming quickly?,What are the best ways to learn Python fast?,1
+1327,2653,2654,How critical is SQL knowledge in data engineering?,What is the best way to become fluent in spoken English?,0
+1328,2655,2656,Which is the best laptop for data science in 2025?,What laptop should I buy for machine learning and data science?,1
+1329,2657,2658,What are the top laptops recommended for data science work?,What is the difference between AI and machine learning?,0
+1330,2659,2660,What are the best ways to learn Python fast?,How do I master Python in a short time?,1
+1331,2661,2662,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+1332,2663,2664,Which is the best laptop for data science in 2025?,What are the top laptops recommended for data science work?,1
+1333,2665,2666,Which is the best laptop for data science in 2025?,What are natural ways to reduce body weight safely?,0
+1334,2667,2668,What is the best way to become fluent in spoken English?,How can I practice speaking English more effectively?,1
+1335,2669,2670,How do I improve my English speaking skills?,What is the best way to crack a data analyst interview?,0
+1336,2671,2672,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+1337,2673,2674,What are the top laptops recommended for data science work?,How can I practice speaking English more effectively?,0
+1338,2675,2676,How can I learn Python programming quickly?,What is the fastest way to learn Python?,1
+1339,2677,2678,What are the top laptops recommended for data science work?,What is the best way to crack a data analyst interview?,0
+1340,2679,2680,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+1341,2681,2682,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+1342,2683,2684,What are the best investment options for beginners?,How do I start investing as a complete beginner?,1
+1343,2685,2686,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+1344,2687,2688,How do I lose weight fast using natural methods?,How can I lose weight naturally without supplements?,1
+1345,2689,2690,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+1346,2691,2692,What is the fastest way to learn Python?,How can I learn Python programming quickly?,1
+1347,2693,2694,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+1348,2695,2696,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+1349,2697,2698,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+1350,2699,2700,What makes SQL essential for data engineers?,Why is SQL important for data engineering?,1
+1351,2701,2702,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+1352,2703,2704,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+1353,2705,2706,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+1354,2707,2708,What are the best ways to learn Python fast?,How do I master Python in a short time?,1
+1355,2709,2710,How can I lose weight naturally without supplements?,How does artificial intelligence differ from machine learning?,0
+1356,2711,2712,Which is the best laptop for data science in 2025?,What laptop should I buy for machine learning and data science?,1
+1357,2713,2714,Can someone explain AI vs ML in simple terms?,What are the top laptops recommended for data science work?,0
+1358,2715,2716,Why is SQL important for data engineering?,What makes SQL essential for data engineers?,1
+1359,2717,2718,What makes SQL essential for data engineers?,What is the best way to crack a data analyst interview?,0
+1360,2719,2720,Can someone explain AI vs ML in simple terms?,How does artificial intelligence differ from machine learning?,1
+1361,2721,2722,How should I study for an entry-level data analyst role?,What are natural ways to reduce body weight safely?,0
+1362,2723,2724,How does artificial intelligence differ from machine learning?,What is the difference between AI and machine learning?,1
+1363,2725,2726,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+1364,2727,2728,How critical is SQL knowledge in data engineering?,What makes SQL essential for data engineers?,1
+1365,2729,2730,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+1366,2731,2732,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+1367,2733,2734,Where should a beginner start investing money?,What makes SQL essential for data engineers?,0
+1368,2735,2736,How do I start investing as a complete beginner?,What are the best investment options for beginners?,1
+1369,2737,2738,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+1370,2739,2740,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+1371,2741,2742,How critical is SQL knowledge in data engineering?,How should I study for an entry-level data analyst role?,0
+1372,2743,2744,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+1373,2745,2746,What are the best ways to learn Python fast?,How can I practice speaking English more effectively?,0
+1374,2747,2748,Why is SQL important for data engineering?,What makes SQL essential for data engineers?,1
+1375,2749,2750,What are the best investment options for beginners?,How does artificial intelligence differ from machine learning?,0
+1376,2751,2752,How do I improve my English speaking skills?,What is the best way to become fluent in spoken English?,1
+1377,2753,2754,What is the capital of France?,What is the population of Germany?,0
+1378,2755,2756,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+1379,2757,2758,How critical is SQL knowledge in data engineering?,How can I practice speaking English more effectively?,0
+1380,2759,2760,How should I study for an entry-level data analyst role?,How do I prepare for data analyst interviews?,1
+1381,2761,2762,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+1382,2763,2764,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+1383,2765,2766,What are the best ways to learn Python fast?,Which is the best laptop for data science in 2025?,0
+1384,2767,2768,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+1385,2769,2770,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+1386,2771,2772,How does artificial intelligence differ from machine learning?,Can someone explain AI vs ML in simple terms?,1
+1387,2773,2774,How do I master Python in a short time?,What are the best investment options for beginners?,0
+1388,2775,2776,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+1389,2777,2778,How should I study for an entry-level data analyst role?,What makes SQL essential for data engineers?,0
+1390,2779,2780,Can someone explain AI vs ML in simple terms?,What is the difference between AI and machine learning?,1
+1391,2781,2782,How can I practice speaking English more effectively?,What laptop should I buy for machine learning and data science?,0
+1392,2783,2784,How does artificial intelligence differ from machine learning?,Can someone explain AI vs ML in simple terms?,1
+1393,2785,2786,What is the fastest way to learn Python?,What are natural ways to reduce body weight safely?,0
+1394,2787,2788,How do I prepare for data analyst interviews?,How should I study for an entry-level data analyst role?,1
+1395,2789,2790,How can I lose weight naturally without supplements?,Which is the best laptop for data science in 2025?,0
+1396,2791,2792,What is the best way to crack a data analyst interview?,How do I prepare for data analyst interviews?,1
+1397,2793,2794,What is the best way to become fluent in spoken English?,How do I start investing as a complete beginner?,0
+1398,2795,2796,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+1399,2797,2798,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+1400,2799,2800,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+1401,2801,2802,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+1402,2803,2804,How should I study for an entry-level data analyst role?,How do I prepare for data analyst interviews?,1
+1403,2805,2806,What is the capital of France?,What is the population of Germany?,0
+1404,2807,2808,What is the fastest way to learn Python?,How can I learn Python programming quickly?,1
+1405,2809,2810,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+1406,2811,2812,How can I practice speaking English more effectively?,How do I improve my English speaking skills?,1
+1407,2813,2814,How can I lose weight naturally without supplements?,What are the best ways to learn Python fast?,0
+1408,2815,2816,Where should a beginner start investing money?,What are the best investment options for beginners?,1
+1409,2817,2818,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+1410,2819,2820,How should I study for an entry-level data analyst role?,How do I prepare for data analyst interviews?,1
+1411,2821,2822,How do I lose weight fast using natural methods?,What are the top laptops recommended for data science work?,0
+1412,2823,2824,How does artificial intelligence differ from machine learning?,What is the difference between AI and machine learning?,1
+1413,2825,2826,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+1414,2827,2828,How do I prepare for data analyst interviews?,How should I study for an entry-level data analyst role?,1
+1415,2829,2830,What is the capital of France?,What is the population of Germany?,0
+1416,2831,2832,How do I improve my English speaking skills?,How can I practice speaking English more effectively?,1
+1417,2833,2834,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+1418,2835,2836,How can I learn Python programming quickly?,What are the best ways to learn Python fast?,1
+1419,2837,2838,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+1420,2839,2840,What are the best ways to learn Python fast?,How do I master Python in a short time?,1
+1421,2841,2842,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+1422,2843,2844,How do I improve my English speaking skills?,What is the best way to become fluent in spoken English?,1
+1423,2845,2846,How can I practice speaking English more effectively?,How should I study for an entry-level data analyst role?,0
+1424,2847,2848,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+1425,2849,2850,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+1426,2851,2852,What laptop should I buy for machine learning and data science?,What are the top laptops recommended for data science work?,1
+1427,2853,2854,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+1428,2855,2856,How can I learn Python programming quickly?,How do I master Python in a short time?,1
+1429,2857,2858,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+1430,2859,2860,How does artificial intelligence differ from machine learning?,Can someone explain AI vs ML in simple terms?,1
+1431,2861,2862,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+1432,2863,2864,What are natural ways to reduce body weight safely?,How do I lose weight fast using natural methods?,1
+1433,2865,2866,What are natural ways to reduce body weight safely?,What is the difference between AI and machine learning?,0
+1434,2867,2868,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+1435,2869,2870,What is the capital of France?,What is the population of Germany?,0
+1436,2871,2872,Where should a beginner start investing money?,How do I start investing as a complete beginner?,1
+1437,2873,2874,How do I improve my English speaking skills?,Can someone explain AI vs ML in simple terms?,0
+1438,2875,2876,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+1439,2877,2878,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+1440,2879,2880,Which is the best laptop for data science in 2025?,What laptop should I buy for machine learning and data science?,1
+1441,2881,2882,What are the best ways to learn Python fast?,What are the top laptops recommended for data science work?,0
+1442,2883,2884,How can I learn Python programming quickly?,What are the best ways to learn Python fast?,1
+1443,2885,2886,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+1444,2887,2888,How do I improve my English speaking skills?,How can I practice speaking English more effectively?,1
+1445,2889,2890,What is the difference between AI and machine learning?,How do I install Docker on Ubuntu?,0
+1446,2891,2892,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+1447,2893,2894,How can I practice speaking English more effectively?,How do I lose weight fast using natural methods?,0
+1448,2895,2896,How do I lose weight fast using natural methods?,How can I lose weight naturally without supplements?,1
+1449,2897,2898,What is the best way to crack a data analyst interview?,How does artificial intelligence differ from machine learning?,0
+1450,2899,2900,What is the fastest way to learn Python?,How do I master Python in a short time?,1
+1451,2901,2902,How can I lose weight naturally without supplements?,What are the top laptops recommended for data science work?,0
+1452,2903,2904,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+1453,2905,2906,Can someone explain AI vs ML in simple terms?,Which is the best laptop for data science in 2025?,0
+1454,2907,2908,How do I prepare for data analyst interviews?,What is the best way to crack a data analyst interview?,1
+1455,2909,2910,How does artificial intelligence differ from machine learning?,Where should a beginner start investing money?,0
+1456,2911,2912,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+1457,2913,2914,What are the top laptops recommended for data science work?,How do I master Python in a short time?,0
+1458,2915,2916,How does artificial intelligence differ from machine learning?,Can someone explain AI vs ML in simple terms?,1
+1459,2917,2918,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+1460,2919,2920,Where should a beginner start investing money?,What are the best investment options for beginners?,1
+1461,2921,2922,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+1462,2923,2924,What are the top laptops recommended for data science work?,Which is the best laptop for data science in 2025?,1
+1463,2925,2926,Can someone explain AI vs ML in simple terms?,How do I master Python in a short time?,0
+1464,2927,2928,How do I lose weight fast using natural methods?,What are natural ways to reduce body weight safely?,1
+1465,2929,2930,What are the best investment options for beginners?,What is the best way to become fluent in spoken English?,0
+1466,2931,2932,How do I start investing as a complete beginner?,Where should a beginner start investing money?,1
+1467,2933,2934,How can I learn Python programming quickly?,What makes SQL essential for data engineers?,0
+1468,2935,2936,What laptop should I buy for machine learning and data science?,Which is the best laptop for data science in 2025?,1
+1469,2937,2938,What makes SQL essential for data engineers?,What is the best way to become fluent in spoken English?,0
+1470,2939,2940,Can someone explain AI vs ML in simple terms?,What is the difference between AI and machine learning?,1
+1471,2941,2942,What are natural ways to reduce body weight safely?,Which is the best laptop for data science in 2025?,0
+1472,2943,2944,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+1473,2945,2946,How do I prepare for data analyst interviews?,What is the salary of a civil engineer in India?,0
+1474,2947,2948,Where should a beginner start investing money?,How do I start investing as a complete beginner?,1
+1475,2949,2950,How do I build a REST API in FastAPI?,How do I create a pivot table in Excel?,0
+1476,2951,2952,How can I lose weight naturally without supplements?,How do I lose weight fast using natural methods?,1
+1477,2953,2954,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+1478,2955,2956,How critical is SQL knowledge in data engineering?,Why is SQL important for data engineering?,1
+1479,2957,2958,Why is SQL important for data engineering?,Which is the best laptop for data science in 2025?,0
+1480,2959,2960,What is the difference between AI and machine learning?,Can someone explain AI vs ML in simple terms?,1
+1481,2961,2962,Which is the best laptop for data science?,How do I replace a MacBook battery?,0
+1482,2963,2964,How do I start investing as a complete beginner?,What are the best investment options for beginners?,1
+1483,2965,2966,What are the best ways to learn Python fast?,What is the best way to become fluent in spoken English?,0
+1484,2967,2968,How does artificial intelligence differ from machine learning?,Can someone explain AI vs ML in simple terms?,1
+1485,2969,2970,What is the capital of France?,What is the population of Germany?,0
+1486,2971,2972,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
+1487,2973,2974,How should I study for an entry-level data analyst role?,What are the best ways to learn Python fast?,0
+1488,2975,2976,How do I start investing as a complete beginner?,What are the best investment options for beginners?,1
+1489,2977,2978,How can I practice speaking English more effectively?,What are the best investment options for beginners?,0
+1490,2979,2980,What are the best investment options for beginners?,Where should a beginner start investing money?,1
+1491,2981,2982,How can I learn Python programming quickly?,What is the best framework for Java web development?,0
+1492,2983,2984,What is the fastest way to learn Python?,What are the best ways to learn Python fast?,1
+1493,2985,2986,Can someone explain AI vs ML in simple terms?,What is the best way to crack a data analyst interview?,0
+1494,2987,2988,How should I study for an entry-level data analyst role?,What is the best way to crack a data analyst interview?,1
+1495,2989,2990,What are the best investment options for beginners?,How do I file income tax returns online?,0
+1496,2991,2992,How does artificial intelligence differ from machine learning?,What is the difference between AI and machine learning?,1
+1497,2993,2994,Why is SQL important for data engineering?,How does HTTP/2 improve website latency?,0
+1498,2995,2996,How can I practice speaking English more effectively?,What is the best way to become fluent in spoken English?,1
+1499,2997,2998,How do I improve my English speaking skills?,Which country has the highest GDP per capita?,0
+1500,2999,3000,What are natural ways to reduce body weight safely?,How can I lose weight naturally without supplements?,1
